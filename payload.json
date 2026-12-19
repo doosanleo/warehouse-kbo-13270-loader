@@ -1,0 +1,3689 @@
+{
+ "batch": {
+  "manifest_kind": "run_json_partial",
+  "manifest_file": "run.json",
+  "manifest_sha256": "9b8194efadfbe3ff80bbe43f680aadf26490f33efda79ef3223e7be84482c903",
+  "games": [
+   13270
+  ],
+  "staged_games": [
+   13270
+  ],
+  "excluded_games": [],
+  "game_keys": {
+   "13270": "2026-04-02|DOO@SAM"
+  },
+  "manifest_counts": {
+   "hitters": 20,
+   "pitchers": 8,
+   "rows": 28
+  },
+  "batch_completeness": "partial",
+  "dataset_key": "kbo_partial_pilot_game_13270_v1",
+  "dataset_lineage": {
+   "dataset_key": "kbo_partial_pilot_game_13270_v1",
+   "coverage_version": "game13270-v1",
+   "coverage_scope": "single game 13270 of nightly-2026-11-18 (game-scoped pilot unit under the 2026-12-18 ruling): 28 staged-new records staged; 2 verified-existing records declared by identity key, not staged; 2 extra cells declared, not staged; 0 exclusions",
+   "partial_manifest_sha256": "248c5968a1074c172f81f1bd74262ad4cf1c064d30890cff6ed1472bd94f666e",
+   "night_run_id": "nightly-2026-11-18",
+   "identity_basis": "source-issued game-scoped partial manifest pin (248c5968...) + coverage version (Q12 applied to the game-scoped unit the 2026-12-18 ruling directed); the key is the pilot key named in the approved proposal, not derived from date or game alone",
+   "supersedes": null
+  },
+  "partial_gate": {
+   "schema": "kbo_partial_batch_manifest_v1",
+   "result": "pass — partial-game gate (Q1) applied to the game-scoped unit: the one partial game verified against the source-issued game-scoped manifest pinned below; the batch is flagged partial and is never a complete night",
+   "partial": true,
+   "manifest_file": "kbo_partial_batch_manifest_v1_13270.json",
+   "manifest_sha256": "248c5968a1074c172f81f1bd74262ad4cf1c064d30890cff6ed1472bd94f666e",
+   "manifest_id": "kbo-partial-pilot-13270-2026-12-18",
+   "issued_by": "KBO source desk (KBO workbook project, ~/workspace/kbo-backfill)",
+   "issued_at": "2026-12-18T12:37:08Z",
+   "issued_under": "Leo approval 2026-12-18 (game-scoped manifest for the Data Railway partial-game pilot, per the Data Railway ChatGPT re-ruling relayed 2026-12-17)",
+   "coverage": {
+    "version": "game13270-v1",
+    "scope": "single game 13270 of nightly-2026-11-18 (game-scoped pilot unit under the 2026-12-18 ruling): 28 staged-new records staged; 2 verified-existing records declared by identity key, not staged; 2 extra cells declared, not staged; 0 exclusions"
+   },
+   "workbook_pin": {
+    "baseline": "CAND-794 (frozen, read-only)",
+    "baseline_sha256": "ea3df47741e8fc2dd2090090b038d8d3fd3634d53498c38fa7e02e77eb3e9d23",
+    "size_bytes": 1341625,
+    "meaning": "the frozen CAND-794 workbook state the source desk verified the 2 existing records against (validate-partial), re-verified by the lane at build (hash + size)"
+   },
+   "games": {
+    "13270": {
+     "game_key": "2026-04-02|DOO@SAM",
+     "validation_mode": "validate-partial",
+     "provenance_class": "partial",
+     "new_counts": {
+      "hitters": 20,
+      "pitchers": 8
+     },
+     "existing_records": [
+      [
+       "Choi Hyoung-woo",
+       "SAM",
+       "batter_game"
+      ],
+      [
+       "Koo Ja-wook",
+       "SAM",
+       "batter_game"
+      ]
+     ],
+     "source_resolved_records": [],
+     "existing_counts": {
+      "hitters": 2,
+      "pitchers": 0
+     },
+     "universe_counts": {
+      "hitters": 22,
+      "pitchers": 8
+     },
+     "extra_cells": [
+      {
+       "name": "Choi Hyoung-woo",
+       "team": "SAM",
+       "cell": "PA"
+      },
+      {
+       "name": "Koo Ja-wook",
+       "team": "SAM",
+       "cell": "PA"
+      }
+     ],
+     "extra_cells_disposition": "declared-not-staged (P3)",
+     "declared_totals_mode": "declared",
+     "declared_totals": {
+      "batting_R_by_team": {
+       "DOO": 2,
+       "SAM": 5
+      },
+      "batting_H_by_team": {
+       "DOO": 4,
+       "SAM": 6
+      },
+      "pitching_outs_by_team": {
+       "DOO": 24,
+       "SAM": 27
+      }
+     },
+     "declared_existing_sums": {
+      "batting_R_by_team": {
+       "SAM": 1
+      },
+      "batting_H_by_team": {
+       "SAM": 2
+      },
+      "pitching_outs_by_team": {}
+     },
+     "coverage_statement": "PARTIAL COVERAGE (ruling 2026-12-18 item 4.3): this unit stages 28 staged-new records of game 13270 only. The 2 verified-existing records (13270|Koo Ja-wook|SAM and 13270|Choi Hyoung-woo|SAM) were NOT staged, and the 2 extra cells (Koo Ja-wook.PA and Choi Hyoung-woo.PA fills) were NOT staged either; the extra cells are cell counts, not additional player records. Known universe 30 = 28 staged + 2 verified-existing + 0 excluded, unexplained_delta 0.",
+     "checks": {
+      "V2_new_recount": "pass",
+      "V_universe_closure": "pass",
+      "V_extra_cells_enumeration": "pass",
+      "V_workbook_rows_recount": "pass — the lane read the pinned CAND-794 workbook directly (VERIFICATION.md Task 2): both verified-existing records are present with PA blank and every other compared cell in agreement with the compiled rows",
+      "V5_game_level": "pass"
+     }
+    }
+   },
+   "batch_totals": {
+    "games_in_night": 1,
+    "games_staged": 1,
+    "games_excluded": 0,
+    "parent_night_games": 6,
+    "records_staged": 28,
+    "records_verified_existing": 2,
+    "records_excluded": 0,
+    "records_universe": 30,
+    "identity": "records_staged + records_verified_existing + records_excluded = records_universe (BACKLOG_DESIGN §2)"
+   },
+   "coverage_statement": "PARTIAL COVERAGE (ruling 2026-12-18 item 4.3): this unit stages 28 staged-new records of game 13270 only. The 2 verified-existing records (13270|Koo Ja-wook|SAM and 13270|Choi Hyoung-woo|SAM) were NOT staged, and the 2 extra cells (Koo Ja-wook.PA and Choi Hyoung-woo.PA fills) were NOT staged either; the extra cells are cell counts, not additional player records. Known universe 30 = 28 staged + 2 verified-existing + 0 excluded, unexplained_delta 0."
+  },
+  "quarantine_gate": {
+   "result": "not_applicable — no quarantined games in this unit",
+   "exclusions": []
+  },
+  "source_failure_return_gate": {
+   "result": "not_applicable — no game in this batch carries a prior SOURCE_FAILURE / RELEASED_UNATTEMPTED record"
+  },
+  "source_resolved_register": {
+   "result": "not_applicable — no source-resolved exceptions register was issued for this unit; the 2 verified-existing records carry no source_resolved label (Q7) and are recorded as manifest-declared verified-existing, corroborated by the lane's own read of the pinned workbook (VERIFICATION.md Task 2)"
+  },
+  "batch_gate_evidence": {
+   "V0": "the source-issued game-scoped manifest + run.json + every artifact they pin recomputed at build; the set is pinned in the registration record and cross-checked by the loader at L0",
+   "V1": "per-game partial-mode harness PASS (stated as partial, never reworded) + run.json source_failures none (checked at build)",
+   "V2": "new-record CSVs recounted fresh against run.json and the manifest; the verified-existing half corroborated cell by cell against the pinned workbook by the lane (VERIFICATION.md Task 2)",
+   "V4_disjoint": "batch game set intersected with the promoted-pool snapshot pinned in this payload (Dec 13 production snapshot)",
+   "V5_declared_totals": "staged sums + manifest-universe existing sums vs the compiled full-game totals, exercised at derive from the pinned compiled artifacts (the manifest pins the full compiled game; its totals reconcile with the official final)",
+   "V6": "register-set gate recomputed at build over the register set pinned in the dispute_gate block; overlap with game 13270 is empty across all three registers",
+   "PARTIAL_GATE": "see the partial_gate block (Q1); game-scoped under the 2026-12-18 ruling, own pinned input, own flag",
+   "QUARANTINE_EXCLUSION": "see the quarantine_gate block (Q2); none in this unit",
+   "SOURCE_FAILURE_RETURN": "see the source_failure_return_gate block (Q3, rev4)",
+   "SOURCE_RESOLVED": "see the source_resolved_register block (Q7, rev4); no labels applied in this unit",
+   "R_GATE": "not_applicable — game 13270 carries no recovery markers"
+  },
+  "v5_game_crosscheck": {
+   "13270": {
+    "batting_R_by_team": {
+     "DOO": 2,
+     "SAM": 4
+    },
+    "batting_H_by_team": {
+     "DOO": 4,
+     "SAM": 4
+    },
+    "pitching_outs_by_team": {
+     "DOO": 24,
+     "SAM": 27
+    }
+   }
+  },
+  "recovery_gate": {
+   "result": "not_applicable — no recovered games in this unit"
+  },
+  "supersession": null,
+  "chronology_basis": "partial-game gate (Q1), game-scoped unit under the 2026-12-18 ruling",
+  "chronology": {
+   "eligible": true,
+   "basis": "partial-game gate (Q1), game-scoped unit under the 2026-12-18 ruling",
+   "ordering": "original queue positions recorded per game; the batch keeps its original position and the lane never reorders (Q4)",
+   "queue_file": "queue/queue.csv",
+   "queue_file_sha256": "49d91bb7da7a41ceb667d03c6888c9dad5e2cb05ec72bdfe608a4ed37db681df",
+   "games": {
+    "13270": 36
+   },
+   "batch_queue_position": 36
+  },
+  "dispute_gate": {
+   "register_set": {
+    "schema": "kbo_register_set_v1",
+    "manifest_sha256": "84adf786394e685176110bea70179f6242e326557e94b1595606f629357f0b92",
+    "registers": [
+     {
+      "name": "disputed_values",
+      "file": "disputed_values.csv",
+      "sha256": "de3d23a0bd37f972c2391d81bcd5f9e31b95ca840934abb494c123514dbc37a4",
+      "version": "source-current",
+      "game_id_column": "mykbo_id",
+      "rows": 31,
+      "distinct_games": 19
+     },
+     {
+      "name": "adjudications",
+      "file": "adjudications.csv",
+      "sha256": "2ba1d4f9f03db00dd0a37be210aa492377227b80b4af04d723c024657eea7ca7",
+      "version": "source-current",
+      "game_id_column": "mykbo_game_id",
+      "rows": 6,
+      "distinct_games": 4
+     },
+     {
+      "name": "baseline_vs_capture_conflict",
+      "file": "disputes/baseline_conflicts_v6.csv",
+      "sha256": "7f28902caffb55d69b342a450624d78af91ba0e45cae4f35a274635ed6b6570f",
+      "version": "6",
+      "game_id_column": "mykbo_id",
+      "rows": 7,
+      "distinct_games": 4
+     }
+    ]
+   },
+   "overlap_games": [],
+   "overlaps_by_register": {},
+   "active_overlap_games": [],
+   "resolved_overlap_games": [],
+   "result": "pass — zero overlap across the pinned register set, recomputed at build"
+  },
+  "run_id": "nightly-2026-11-18",
+  "league": "KBO",
+  "loader_version": "kbo_cadence_loader_v8",
+  "builder_version": "kbo_pilot13270_build_v1 (lane game-scoped build wrapper; payload schema and derivation are rev8: derive.py unmodified, loader kbo_cadence_loader_v8)",
+  "mapping_spec": {
+   "name": "kbo_backfill",
+   "version": "v2",
+   "sha256": "2a41cc5db397e96c259780cf909befa34b9e5967cf699c1a89f3b1afb1cdbbcd"
+  },
+  "promoted_game_sets": {
+   "kbo_backfill_2026_night_2026-11-16": [
+    13273,
+    13993,
+    13995,
+    13997,
+    14005,
+    14006
+   ],
+   "kbo_backfill_2026_night_2026-11-17": [
+    14009,
+    14010,
+    14011,
+    14024,
+    14025,
+    14027
+   ],
+   "kbo_pilot_4g_v1": [
+    13982,
+    13988,
+    13990,
+    13992
+   ]
+  },
+  "roster_sha256": "6c013cf007f57f2736259a58ec3314d32ef8f187939341ed4a2950b00802d450",
+  "roster": [
+   [
+    "Ahn Hyun-min",
+    "KT",
+    null
+   ],
+   [
+    "An Chi-hong",
+    "KIW",
+    null
+   ],
+   [
+    "An Jae-seok",
+    "DOO",
+    null
+   ],
+   [
+    "An Sang-hyun",
+    "SSG",
+    null
+   ],
+   [
+    "Anders Tolhurst",
+    "LG",
+    null
+   ],
+   [
+    "Ariel Jurado",
+    "SAM",
+    null
+   ],
+   [
+    "Austin Dean",
+    "LG",
+    null
+   ],
+   [
+    "Bae Chan-seung",
+    "SAM",
+    null
+   ],
+   [
+    "Bae Jae-june",
+    "LG",
+    null
+   ],
+   [
+    "Bae Je-seong",
+    "KT",
+    null
+   ],
+   [
+    "Baek Jung-hyun",
+    "SAM",
+    null
+   ],
+   [
+    "Baek Seung-hyeon",
+    "LG",
+    null
+   ],
+   [
+    "Bruce Zimmermann",
+    "HAN",
+    null
+   ],
+   [
+    "Byun Woo-hyuk",
+    "KIA",
+    null
+   ],
+   [
+    "Chae Hyun-woo",
+    "SSG",
+    null
+   ],
+   [
+    "Chang Kyu-hyun",
+    "HAN",
+    null
+   ],
+   [
+    "Cheon Seong-ho",
+    "LG",
+    null
+   ],
+   [
+    "Cho Dae-hyun",
+    "KT",
+    null
+   ],
+   [
+    "Cho Dong-uk",
+    "HAN",
+    null
+   ],
+   [
+    "Cho Hyeong-woo",
+    "SSG",
+    null
+   ],
+   [
+    "Cho Sang-woo",
+    "KIA",
+    null
+   ],
+   [
+    "Cho Se-jin",
+    "LOT",
+    null
+   ],
+   [
+    "Cho Young-gun",
+    "KIW",
+    null
+   ],
+   [
+    "Choi Hyoung-woo",
+    "SAM",
+    null
+   ],
+   [
+    "Choi In-ho",
+    "HAN",
+    null
+   ],
+   [
+    "Choi Jae-young",
+    "KIW",
+    null
+   ],
+   [
+    "Choi Ji-hoon",
+    "SSG",
+    null
+   ],
+   [
+    "Choi Joo-hwan",
+    "KIW",
+    null
+   ],
+   [
+    "Choi Jun-yong",
+    "LOT",
+    null
+   ],
+   [
+    "Choi Min-jun",
+    "SSG",
+    null
+   ],
+   [
+    "Choi Min-seok",
+    "DOO",
+    null
+   ],
+   [
+    "Choi Seung-yong",
+    "DOO",
+    null
+   ],
+   [
+    "Choi Won-jun",
+    "KT",
+    null
+   ],
+   [
+    "Choi Won-tae",
+    "SAM",
+    null
+   ],
+   [
+    "Choi Won-yeong",
+    "LG",
+    null
+   ],
+   [
+    "Choi Yu-bin",
+    "HAN",
+    null
+   ],
+   [
+    "Choo Jae-hyun",
+    "KIW",
+    null
+   ],
+   [
+    "Chris Paddack",
+    "SAM",
+    null
+   ],
+   [
+    "Elvin Rodríguez",
+    "LOT",
+    null
+   ],
+   [
+    "Eo Joon-seo",
+    "KIW",
+    null
+   ],
+   [
+    "Esteban Perlaza",
+    "HAN",
+    null
+   ],
+   [
+    "Go Seung-min",
+    "LOT",
+    null
+   ],
+   [
+    "Go Woo-suk",
+    "LG",
+    null
+   ],
+   [
+    "Gu Bon-hyeok",
+    "LG",
+    null
+   ],
+   [
+    "Guillermo Heredia",
+    "SSG",
+    null
+   ],
+   [
+    "Gwon Hyuk-bin",
+    "KIW",
+    null
+   ],
+   [
+    "Ha Ju-suk",
+    "KIA",
+    null
+   ],
+   [
+    "Han Dong-hui",
+    "LOT",
+    null
+   ],
+   [
+    "Han Ji-youn",
+    "HAN",
+    null
+   ],
+   [
+    "Han Jun-su",
+    "KIA",
+    null
+   ],
+   [
+    "Han Seung-taek",
+    "KT",
+    null
+   ],
+   [
+    "Han Tae-yang",
+    "LOT",
+    null
+   ],
+   [
+    "Harold Castro",
+    "KIA",
+    null
+   ],
+   [
+    "Heo In-seo",
+    "HAN",
+    null
+   ],
+   [
+    "Heo Kyoung-min",
+    "KT",
+    null
+   ],
+   [
+    "Hong Chang-ki",
+    "LG",
+    null
+   ],
+   [
+    "Hong Dae-in",
+    "SSG",
+    null
+   ],
+   [
+    "Hwang Dae-in",
+    "KIA",
+    null
+   ],
+   [
+    "Hwang Dong-ha",
+    "KIA",
+    null
+   ],
+   [
+    "Hwang Seong-bin",
+    "LOT",
+    null
+   ],
+   [
+    "Hyeon Do-hoon",
+    "LOT",
+    null
+   ],
+   [
+    "Iimura Shota",
+    "LOT",
+    null
+   ],
+   [
+    "Im Chan-kyu",
+    "LG",
+    null
+   ],
+   [
+    "Im Gi-yeong",
+    "SAM",
+    null
+   ],
+   [
+    "James Naile",
+    "KIA",
+    null
+   ],
+   [
+    "Jang Chan-hee",
+    "SAM",
+    null
+   ],
+   [
+    "Jang Du-seong",
+    "LOT",
+    null
+   ],
+   [
+    "Jang Hyun-sik",
+    "LG",
+    null
+   ],
+   [
+    "Jang Jin-hyuk",
+    "KT",
+    null
+   ],
+   [
+    "Jang Jun-won",
+    "KT",
+    null
+   ],
+   [
+    "Jang Seung-hyun",
+    "SAM",
+    null
+   ],
+   [
+    "Jang Sung-woo",
+    "KT",
+    null
+   ],
+   [
+    "Jang Yoo-ho",
+    "HAN",
+    null
+   ],
+   [
+    "Jeon Byeong-woo",
+    "SAM",
+    null
+   ],
+   [
+    "Jeon Jun-woo",
+    "LOT",
+    null
+   ],
+   [
+    "Jeon Min-jae",
+    "LOT",
+    null
+   ],
+   [
+    "Jeon Sang-hyun",
+    "KIA",
+    null
+   ],
+   [
+    "Jeon Ui-san",
+    "SSG",
+    null
+   ],
+   [
+    "Jeon Young-jun",
+    "SSG",
+    null
+   ],
+   [
+    "Jeong Hyun-chang",
+    "KIA",
+    null
+   ],
+   [
+    "Jeong Jun-jae",
+    "SSG",
+    null
+   ],
+   [
+    "Jeong Woo-joo",
+    "HAN",
+    null
+   ],
+   [
+    "Jeremy Beasley",
+    "LOT",
+    null
+   ],
+   [
+    "Jhun Jun-pyo",
+    "KIW",
+    null
+   ],
+   [
+    "Jo Soo-haeng",
+    "DOO",
+    null
+   ],
+   [
+    "Jon Kennedy",
+    "LG",
+    null
+   ],
+   [
+    "Joo Hyo-sang",
+    "KIA",
+    null
+   ],
+   [
+    "Joo Hyun-sang",
+    "HAN",
+    null
+   ],
+   [
+    "Jung Eun-won",
+    "HAN",
+    null
+   ],
+   [
+    "Jung Hai-young",
+    "KIA",
+    null
+   ],
+   [
+    "Jung Soo-bin",
+    "DOO",
+    null
+   ],
+   [
+    "Kanakubo Yuto",
+    "KIW",
+    null
+   ],
+   [
+    "Kang Baek-ho",
+    "HAN",
+    null
+   ],
+   [
+    "Kang Jae-min",
+    "HAN",
+    null
+   ],
+   [
+    "Kang Kun-woo",
+    "HAN",
+    null
+   ],
+   [
+    "Kang Min-ho",
+    "SAM",
+    null
+   ],
+   [
+    "Kang Seung-ho",
+    "DOO",
+    null
+   ],
+   [
+    "Keston Hiura",
+    "KIW",
+    null
+   ],
+   [
+    "Kim Baek-san",
+    "SAM",
+    null
+   ],
+   [
+    "Kim Beom-su",
+    "KIA",
+    null
+   ],
+   [
+    "Kim Dae-han",
+    "DOO",
+    null
+   ],
+   [
+    "Kim Do-hwan",
+    "SAM",
+    null
+   ],
+   [
+    "Kim Do-yeong",
+    "KIA",
+    null
+   ],
+   [
+    "Kim Dong-heon",
+    "KIW",
+    null
+   ],
+   [
+    "Kim Dong-hyeok",
+    "LOT",
+    null
+   ],
+   [
+    "Kim Gang-hyun",
+    "LOT",
+    null
+   ],
+   [
+    "Kim Gun-hee",
+    "KIW",
+    null
+   ],
+   [
+    "Kim Han-jung",
+    "DOO",
+    null
+   ],
+   [
+    "Kim Ho-ryung",
+    "KIA",
+    null
+   ],
+   [
+    "Kim Hun-gon",
+    "SAM",
+    null
+   ],
+   [
+    "Kim Hyeon-joon",
+    "SAM",
+    null
+   ],
+   [
+    "Kim Hyun-soo",
+    "KT",
+    null
+   ],
+   [
+    "Kim Jae-hwan",
+    "SSG",
+    null
+   ],
+   [
+    "Kim Jae-hyun",
+    "KIW",
+    null
+   ],
+   [
+    "Kim Jae-ung",
+    "KIW",
+    null
+   ],
+   [
+    "Kim Jeong-min",
+    "SSG",
+    null
+   ],
+   [
+    "Kim Jeong-woo",
+    "DOO",
+    null
+   ],
+   [
+    "Kim Jeong-woon",
+    "KT",
+    null
+   ],
+   [
+    "Kim Ji-chan",
+    "SAM",
+    null
+   ],
+   [
+    "Kim Jin-su",
+    "LG",
+    null
+   ],
+   [
+    "Kim Jong-soo",
+    "HAN",
+    null
+   ],
+   [
+    "Kim Kang-ryul",
+    "LG",
+    null
+   ],
+   [
+    "Kim Keon-woo",
+    "SSG",
+    null
+   ],
+   [
+    "Kim Ki-jun",
+    "LOT",
+    null
+   ],
+   [
+    "Kim Ki-yeon",
+    "DOO",
+    null
+   ],
+   [
+    "Kim Kyu-sung",
+    "KIA",
+    null
+   ],
+   [
+    "Kim Min-hyuck",
+    "KT",
+    null
+   ],
+   [
+    "Kim Min-kyu",
+    "KIA",
+    null
+   ],
+   [
+    "Kim Min-suk",
+    "DOO",
+    null
+   ],
+   [
+    "Kim Sang-jun",
+    "SAM",
+    null
+   ],
+   [
+    "Kim Sang-su",
+    "KT",
+    null
+   ],
+   [
+    "Kim Se-min",
+    "LOT",
+    null
+   ],
+   [
+    "Kim Seo-hyeon",
+    "HAN",
+    null
+   ],
+   [
+    "Kim Seon-gi",
+    "KIW",
+    null
+   ],
+   [
+    "Kim Seong-jin",
+    "KIW",
+    null
+   ],
+   [
+    "Kim Seong-yoon",
+    "SAM",
+    null
+   ],
+   [
+    "Kim Sun-bin",
+    "KIA",
+    null
+   ],
+   [
+    "Kim Tae-gun",
+    "KIA",
+    null
+   ],
+   [
+    "Kim Tae-hoon",
+    "SAM",
+    null
+   ],
+   [
+    "Kim Tae-jin",
+    "KIW",
+    null
+   ],
+   [
+    "Kim Tae-kyun",
+    "LOT",
+    null
+   ],
+   [
+    "Kim Tae-yean",
+    "HAN",
+    null
+   ],
+   [
+    "Kim Taek-yeon",
+    "DOO",
+    null
+   ],
+   [
+    "Kim Won-jung",
+    "LOT",
+    null
+   ],
+   [
+    "Kim Woong-bin",
+    "KIW",
+    null
+   ],
+   [
+    "Kim Young-hyun",
+    "DOO",
+    null
+   ],
+   [
+    "Kim Young-woo",
+    "LG",
+    null
+   ],
+   [
+    "Kim Young-woong",
+    "SAM",
+    null
+   ],
+   [
+    "Kim Yun-ha",
+    "KIW",
+    null
+   ],
+   [
+    "Kim Yun-sik",
+    "LG",
+    null
+   ],
+   [
+    "Ko Myeong-jun",
+    "SSG",
+    null
+   ],
+   [
+    "Ko Young-pyo",
+    "KT",
+    null
+   ],
+   [
+    "Koo Ja-wook",
+    "SAM",
+    null
+   ],
+   [
+    "Kwak Do-gyu",
+    "KIA",
+    null
+   ],
+   [
+    "Kwon Dong-jin",
+    "KT",
+    null
+   ],
+   [
+    "Kwon Kwang-min",
+    "HAN",
+    null
+   ],
+   [
+    "Lee Byeong-heon",
+    "DOO",
+    null
+   ],
+   [
+    "Lee Chang-yong",
+    "SAM",
+    null
+   ],
+   [
+    "Lee Do-yun",
+    "HAN",
+    null
+   ],
+   [
+    "Lee Eui-lee",
+    "KIA",
+    null
+   ],
+   [
+    "Lee Geun-wook",
+    "SSG",
+    null
+   ],
+   [
+    "Lee Hae-seung",
+    "SAM",
+    null
+   ],
+   [
+    "Lee Ho-jun",
+    "LOT",
+    null
+   ],
+   [
+    "Lee Ho-yeon",
+    "KIA",
+    null
+   ],
+   [
+    "Lee Hyung-jong",
+    "KIW",
+    null
+   ],
+   [
+    "Lee Jae-hyeon",
+    "SAM",
+    null
+   ],
+   [
+    "Lee Jae-won",
+    "LG",
+    null
+   ],
+   [
+    "Lee Jeong-hun",
+    "KT",
+    null
+   ],
+   [
+    "Lee Ji-young",
+    "SSG",
+    null
+   ],
+   [
+    "Lee Jin-ha",
+    "LOT",
+    null
+   ],
+   [
+    "Lee Ju-heon",
+    "LG",
+    null
+   ],
+   [
+    "Lee Ju-hyoung",
+    "KIW",
+    null
+   ],
+   [
+    "Lee Jun-seo",
+    "LOT",
+    null
+   ],
+   [
+    "Lee Seung-hyun",
+    "SAM",
+    "51454"
+   ],
+   [
+    "Lee Seung-hyun",
+    "SAM",
+    "60146"
+   ],
+   [
+    "Lee Seung-min",
+    "SAM",
+    null
+   ],
+   [
+    "Lee Sung-gyu",
+    "SAM",
+    null
+   ],
+   [
+    "Lee Tae-yang",
+    "KIA",
+    null
+   ],
+   [
+    "Lee Won-seok",
+    "HAN",
+    null
+   ],
+   [
+    "Lee Woo-chan",
+    "LG",
+    null
+   ],
+   [
+    "Lee Yong-chan",
+    "DOO",
+    null
+   ],
+   [
+    "Lee Young-bin",
+    "LG",
+    null
+   ],
+   [
+    "Lee Young-ha",
+    "DOO",
+    null
+   ],
+   [
+    "Lee Young-jae",
+    "LOT",
+    null
+   ],
+   [
+    "Lee Yu-chan",
+    "DOO",
+    null
+   ],
+   [
+    "Lewin Díaz",
+    "SAM",
+    null
+   ],
+   [
+    "Lim Byeong-wuk",
+    "KIW",
+    null
+   ],
+   [
+    "Lim Geun-woo",
+    "SSG",
+    null
+   ],
+   [
+    "Lim Jin-muk",
+    "KIW",
+    null
+   ],
+   [
+    "Matthew Davidson",
+    "KIW",
+    null
+   ],
+   [
+    "Miyamori Satoshi",
+    "SAM",
+    null
+   ],
+   [
+    "Moon Bo-gyeong",
+    "LG",
+    null
+   ],
+   [
+    "Moon Hyun-bin",
+    "HAN",
+    null
+   ],
+   [
+    "Moon Jeong-bin",
+    "LG",
+    null
+   ],
+   [
+    "Moon Sung-ju",
+    "LG",
+    null
+   ],
+   [
+    "Na Gyun-an",
+    "LOT",
+    null
+   ],
+   [
+    "Na Seung-yeup",
+    "LOT",
+    null
+   ],
+   [
+    "Na Sung-bum",
+    "KIA",
+    null
+   ],
+   [
+    "No Jin-hyuk",
+    "LOT",
+    null
+   ],
+   [
+    "Oh Ji-hwan",
+    "LG",
+    null
+   ],
+   [
+    "Oh Myeong-jin",
+    "DOO",
+    null
+   ],
+   [
+    "Oh Sun-jin",
+    "KIW",
+    null
+   ],
+   [
+    "Oh Tae-gon",
+    "SSG",
+    null
+   ],
+   [
+    "Oh Won-seok",
+    "KT",
+    null
+   ],
+   [
+    "Oh Yoon-suk",
+    "KT",
+    null
+   ],
+   [
+    "Owen White",
+    "HAN",
+    null
+   ],
+   [
+    "Park Chan-ho",
+    "DOO",
+    null
+   ],
+   [
+    "Park Chan-hyeok",
+    "KIW",
+    null
+   ],
+   [
+    "Park Chan-hyung",
+    "LOT",
+    null
+   ],
+   [
+    "Park Chi-guk",
+    "DOO",
+    null
+   ],
+   [
+    "Park Dong-won",
+    "LG",
+    null
+   ],
+   [
+    "Park Gye-beom",
+    "SAM",
+    null
+   ],
+   [
+    "Park Hae-min",
+    "LG",
+    null
+   ],
+   [
+    "Park Han-gyeol",
+    "KIW",
+    null
+   ],
+   [
+    "Park Jae-hyun",
+    "KIA",
+    null
+   ],
+   [
+    "Park Jae-kyu",
+    "HAN",
+    null
+   ],
+   [
+    "Park Jeong-hun",
+    "KIW",
+    null
+   ],
+   [
+    "Park Jeong-min",
+    "LOT",
+    null
+   ],
+   [
+    "Park Ji-hoon",
+    "DOO",
+    null
+   ],
+   [
+    "Park Ji-sung",
+    "KIW",
+    null
+   ],
+   [
+    "Park Jin-hyung",
+    "KIW",
+    null
+   ],
+   [
+    "Park Ju-hong",
+    "KIW",
+    null
+   ],
+   [
+    "Park Jun-hyun",
+    "KIW",
+    null
+   ],
+   [
+    "Park Jun-soon",
+    "DOO",
+    null
+   ],
+   [
+    "Park Jun-young",
+    "HAN",
+    null
+   ],
+   [
+    "Park Jung-hyun",
+    "HAN",
+    null
+   ],
+   [
+    "Park Jung-woo",
+    "KIA",
+    null
+   ],
+   [
+    "Park Kun-woo",
+    "LOT",
+    null
+   ],
+   [
+    "Park Min",
+    "KIA",
+    null
+   ],
+   [
+    "Park Se-woong",
+    "LOT",
+    null
+   ],
+   [
+    "Park Seong-han",
+    "SSG",
+    null
+   ],
+   [
+    "Park Seung-kyu",
+    "SAM",
+    null
+   ],
+   [
+    "Park Seung-wook",
+    "LOT",
+    null
+   ],
+   [
+    "Park Si-won",
+    "LG",
+    null
+   ],
+   [
+    "Park Yeong-hyun",
+    "KT",
+    null
+   ],
+   [
+    "Park Yun-sung",
+    "KIW",
+    null
+   ],
+   [
+    "Pedro Ávila",
+    "SSG",
+    null
+   ],
+   [
+    "Raúl Alcántara",
+    "KIW",
+    null
+   ],
+   [
+    "Roh Si-hwan",
+    "HAN",
+    null
+   ],
+   [
+    "Ryu Hyun-in",
+    "KT",
+    null
+   ],
+   [
+    "Ryu Hyun-jun",
+    "DOO",
+    null
+   ],
+   [
+    "Ryu Ji-hyuk",
+    "SAM",
+    null
+   ],
+   [
+    "Ryu Jun-kyu",
+    "KT",
+    null
+   ],
+   [
+    "Ryu Seung-min",
+    "DOO",
+    null
+   ],
+   [
+    "Sam Hilliard",
+    "KT",
+    null
+   ],
+   [
+    "Shin Min-jae",
+    "LG",
+    null
+   ],
+   [
+    "Shirakawa Keisho",
+    "KIA",
+    null
+   ],
+   [
+    "Sim Woo-jun",
+    "HAN",
+    null
+   ],
+   [
+    "Son Ah-seop",
+    "DOO",
+    null
+   ],
+   [
+    "Son Dong-hyun",
+    "KT",
+    null
+   ],
+   [
+    "Son Ju-young",
+    "LG",
+    null
+   ],
+   [
+    "Son Min-seok",
+    "KT",
+    null
+   ],
+   [
+    "Son Seong-bin",
+    "LOT",
+    null
+   ],
+   [
+    "Son Yung-jun",
+    "LG",
+    null
+   ],
+   [
+    "Song Chan-eui",
+    "LG",
+    null
+   ],
+   [
+    "Sugimoto Koki",
+    "KT",
+    null
+   ],
+   [
+    "Sung Yeong-tak",
+    "KIA",
+    null
+   ],
+   [
+    "Takada Takuto",
+    "DOO",
+    null
+   ],
+   [
+    "Takeda Shota",
+    "SSG",
+    null
+   ],
+   [
+    "Trenton Brooks",
+    "KIW",
+    null
+   ],
+   [
+    "Víctor Reyes",
+    "LOT",
+    null
+   ],
+   [
+    "Wes Benjamin",
+    "DOO",
+    null
+   ],
+   [
+    "Won Jong-hyan",
+    "KIW",
+    null
+   ],
+   [
+    "Won Jong-hyeok",
+    "HAN",
+    null
+   ],
+   [
+    "Woo Kang-hoon",
+    "LG",
+    null
+   ],
+   [
+    "Yang Eui-ji",
+    "DOO",
+    null
+   ],
+   [
+    "Yang Hyeon-jong",
+    "KIA",
+    null
+   ],
+   [
+    "Yang Suk-hwan",
+    "DOO",
+    null
+   ],
+   [
+    "Yeo Dong-uk",
+    "KIW",
+    null
+   ],
+   [
+    "Yi Jung-yong",
+    "LG",
+    null
+   ],
+   [
+    "Yonathan Perlaza",
+    "HAN",
+    null
+   ],
+   [
+    "Yonny Chirinos",
+    "LG",
+    null
+   ],
+   [
+    "Yoo Kang-nam",
+    "LOT",
+    null
+   ],
+   [
+    "Yoo Ro-gyeol",
+    "HAN",
+    null
+   ],
+   [
+    "Yoon Dong-hee",
+    "LOT",
+    null
+   ],
+   [
+    "Yu Min",
+    "HAN",
+    null
+   ],
+   [
+    "Yum Seung-won",
+    "KIW",
+    null
+   ],
+   [
+    "Yun Jun-ho",
+    "DOO",
+    null
+   ],
+   [
+    "Yun Seok-won",
+    "KIW",
+    null
+   ],
+   [
+    "Yun Tae-ho",
+    "DOO",
+    null
+   ],
+   [
+    "Yunior Severino",
+    "DOO",
+    null
+   ]
+  ],
+  "roster_duplicate_report": [
+   {
+    "name": "Lee Seung-hyun",
+    "players": [
+     {
+      "team": "SAM",
+      "pcode": "51454"
+     },
+     {
+      "team": "SAM",
+      "pcode": "60146"
+     }
+    ]
+   }
+  ],
+  "restriction": "Research-only: no betting application, no prediction-engine connection, no redistribution (MyKBO Terms §6).",
+  "identity": {
+   "pcode_by_row": {
+    "23": "51454"
+   },
+   "first_link": {},
+   "fingerprints": {
+    "23": {
+     "IP": "5",
+     "PitchingOuts": "15",
+     "Strikeouts": "5",
+     "HitsAllowed": "2",
+     "WalksAllowed": "2",
+     "EarnedRuns": "1",
+     "Pitches": "79",
+     "Decision": "ND"
+    }
+   }
+  },
+  "identity_assertion": {
+   "schema": "kbo_identity_assertion_v1",
+   "assertion_id": "assert-13270-lee-seung-hyun-sam-51454",
+   "ruling": "ChatGPT ruling 2026-12-18 (CHATGPT_RULINGS_2026-12-18.md item 4.1): single-record identity assertion for 13270 / SAM / Lee Seung-hyun, approved only after the pinned source evidence confirms the game's starter was number 57 and independently links number 57 to pcode 51454",
+   "record": "13270|Lee Seung-hyun|SAM",
+   "row_index": 23,
+   "asserted_pcode": "51454",
+   "resolution_lineage": {
+    "evidence": [
+     {
+      "role": "raw game evidence (game 13270)",
+      "file": "evidence/raw_13270.md",
+      "sha256": "2c7274ce0f7a6a235a1a78544cacacd879561b0dd66ef7ad7badef0dc0466913",
+      "establishes": "Samsung's Lee Seung-hyun in game 13270 wore number 57 and was the starting pitcher: pitching table line 'Lee Seung-hyun #57, 1.80, 5, 79, 1,1,2,0, 5,2,1, GS 61' (line 49); PBP 'Lee Seung-hyun (Samsung starter)' (line 62); pitcher entries 'Starters: Lee Seung-hyun (Samsung) top 1st' (line 67); Samsung lineup 'SP: Lee Seung-hyun' (line 77); the artifact's own FLAG distinguishing him from Samsung's #26 Lee Seung-hyun (line 80). The same file's hash is pinned by the source-issued manifest (active_artifacts) and by the parent night's raw_hashes.txt."
+     },
+     {
+      "role": "pcode-to-player evidence (game 14011 identity supersession, source-issued 2026-11-24)",
+      "file": "evidence/identity_disambiguation_14011.csv",
+      "sha256": "f43280923d6d42afd219fd669bd9e26a96fc8ec8f0bda7231a5c2353c93919d3",
+      "establishes": "Independently of game 13270: the Samsung Lee Seung-hyun who is the starter wearing number 57 is KBO pcode 51454 (row: game 14011, SAM, Lee Seung-hyun, starter Yes, jersey 57, pcode 51454, b. 2002-05-19, L; cited to eng.koreabaseball.com PlayerInfoPitcher GameLogs pcode 51454, profile No. 57, read 2026-11-24). The same record distinguishes pcode 60146 (number 26, reliever) as a distinct player."
+     }
+    ],
+    "link_1_raw_game_evidence": "confirmed at build: raw_13270.md shows Samsung's Lee Seung-hyun wearing #57 and starting (pitching line 49, PBP lines 62/67, lineup line 77, FLAG line 80)",
+    "link_2_pcode_linkage": "confirmed at build: identity_disambiguation_14011.csv row (Lee Seung-hyun, SAM, starter Yes, jersey 57) carries kbo_pcode 51454, cited to the official KBO record room",
+    "registry_check": "confirmed at build: pcode 51454 matches exactly one roster-snapshot entry, (Lee Seung-hyun, SAM), agreeing with the record",
+    "derivation_effect": "the record's identity carries the asserted pcode, so the pinned derive.py resolves it pcode-first (method pcode_registry) to that one player; without the assertion the same record derives ambiguous (multiple_plausible_players) and the rev8 ambiguity stop refuses the batch",
+    "scope": "This assertion applies to the single record named above and to no other record, game, or batch. No name-only exception is authorized for any other row (ruling item 4.1)."
+   }
+  },
+  "pa_evidence": {
+   "check": "row-by-row PA verification of all 20 staged hitters against raw_13270.md (build/pa_check.json): compiled PA == AB+BB+HBP+SH+SF under the corrected definition, components cross-checked against the artifact's batting tables; 0 disagreements",
+   "defect_ref": "BVC-2026-003 / ChatGPT Directive 2026-12-17-031 (source compiler PA definition, OPEN in the source project; correction referred to the source desk)",
+   "extra_cell_discrepancy": {
+    "record": "13270|Choi Hyoung-woo|SAM",
+    "field": "PA",
+    "compiled": 3,
+    "source_audited": 4,
+    "cause": "8th-inning sacrifice fly in raw_13270.md PBP; the compiled PA derives AB+BB+HBP under the registered defect",
+    "disposition": "declared-not-staged; never written by this pilot; recorded here and in the payload evidence only"
+   },
+   "not_claimed": "the staging run does not claim all 30 records' PA values verified: the 2 verified-existing records were not staged (ruling item 4.2). Koo Ja-wook's extra-cell fill (4) is correct under both definitions; Choi Hyoung-woo's (3 compiled, 4 source-audited) is the discrepancy recorded above."
+  },
+  "staged_set_digest": "2347fd2199d0af0a07a4b9080d8ac30a5a797c412fe08ffa5c8c378133499d2b"
+ },
+ "rows": [
+  {
+   "row_index": 0,
+   "sheet_name": "staged_new_hitters_13270.csv",
+   "source_row": 1,
+   "row_kind": "batter_game",
+   "mykbo_game_id": 13270,
+   "raw_row": {
+    "payload_kind": "batter_game_row",
+    "source_file": "staged_new_hitters_13270.csv",
+    "source_row": 1,
+    "mykbo_game_id": 13270,
+    "cells": {
+     "mykbo_game_id": "13270",
+     "game_date": "2026-04-02",
+     "date_serial_if_appended": "46114",
+     "player": "Park Chan-ho",
+     "team": "DOO",
+     "opponent": "SAM",
+     "opposing_starter": "Lee Seung-hyun",
+     "AB": "4",
+     "PA": "4",
+     "H": "0",
+     "Singles": "0",
+     "Doubles": "0",
+     "Triples": "0",
+     "HR": "0",
+     "TotalBases": "0",
+     "R": "0",
+     "RBI": "0",
+     "BB": "0",
+     "HBP": "0",
+     "SO": "0",
+     "SB": "0",
+     "HitsRunsRBIs": "0",
+     "FantasyVerified": "",
+     "FantasyCalculated": "",
+     "Season": "2026",
+     "TeamCode": "DOO",
+     "OpponentCode": "SAM",
+     "HomeAway": "Away",
+     "Position": "SS",
+     "BattingOrder": "1",
+     "SourceURL": "https://mykbostats.com/games/13270",
+     "Status": "PROPOSED_NOT_APPLIED",
+     "Notes": ""
+    }
+   },
+   "row_hash_sha256": "8915dd8907d392d78c4c385f40bfe1edffcc49531fe8ec9df777a119874e6499"
+  },
+  {
+   "row_index": 1,
+   "sheet_name": "staged_new_hitters_13270.csv",
+   "source_row": 2,
+   "row_kind": "batter_game",
+   "mykbo_game_id": 13270,
+   "raw_row": {
+    "payload_kind": "batter_game_row",
+    "source_file": "staged_new_hitters_13270.csv",
+    "source_row": 2,
+    "mykbo_game_id": 13270,
+    "cells": {
+     "mykbo_game_id": "13270",
+     "game_date": "2026-04-02",
+     "date_serial_if_appended": "46114",
+     "player": "Jung Soo-bin",
+     "team": "DOO",
+     "opponent": "SAM",
+     "opposing_starter": "Lee Seung-hyun",
+     "AB": "4",
+     "PA": "4",
+     "H": "1",
+     "Singles": "1",
+     "Doubles": "0",
+     "Triples": "0",
+     "HR": "0",
+     "TotalBases": "1",
+     "R": "0",
+     "RBI": "0",
+     "BB": "0",
+     "HBP": "0",
+     "SO": "2",
+     "SB": "0",
+     "HitsRunsRBIs": "1",
+     "FantasyVerified": "",
+     "FantasyCalculated": "",
+     "Season": "2026",
+     "TeamCode": "DOO",
+     "OpponentCode": "SAM",
+     "HomeAway": "Away",
+     "Position": "CF",
+     "BattingOrder": "2",
+     "SourceURL": "https://mykbostats.com/games/13270",
+     "Status": "PROPOSED_NOT_APPLIED",
+     "Notes": ""
+    }
+   },
+   "row_hash_sha256": "3a38e2794bd6e0c6d1d9642d62df239dce99197267fc120a04bf11d108cd25c1"
+  },
+  {
+   "row_index": 2,
+   "sheet_name": "staged_new_hitters_13270.csv",
+   "source_row": 3,
+   "row_kind": "batter_game",
+   "mykbo_game_id": 13270,
+   "raw_row": {
+    "payload_kind": "batter_game_row",
+    "source_file": "staged_new_hitters_13270.csv",
+    "source_row": 3,
+    "mykbo_game_id": 13270,
+    "cells": {
+     "mykbo_game_id": "13270",
+     "game_date": "2026-04-02",
+     "date_serial_if_appended": "46114",
+     "player": "Yang Suk-hwan",
+     "team": "DOO",
+     "opponent": "SAM",
+     "opposing_starter": "Lee Seung-hyun",
+     "AB": "4",
+     "PA": "4",
+     "H": "0",
+     "Singles": "0",
+     "Doubles": "0",
+     "Triples": "0",
+     "HR": "0",
+     "TotalBases": "0",
+     "R": "0",
+     "RBI": "0",
+     "BB": "0",
+     "HBP": "0",
+     "SO": "0",
+     "SB": "0",
+     "HitsRunsRBIs": "0",
+     "FantasyVerified": "",
+     "FantasyCalculated": "",
+     "Season": "2026",
+     "TeamCode": "DOO",
+     "OpponentCode": "SAM",
+     "HomeAway": "Away",
+     "Position": "1B",
+     "BattingOrder": "3",
+     "SourceURL": "https://mykbostats.com/games/13270",
+     "Status": "PROPOSED_NOT_APPLIED",
+     "Notes": ""
+    }
+   },
+   "row_hash_sha256": "a677ef8ac9c1c12dcedadf90c9ae2039fa01f8fd47f1d4883e9b6017270dcff6"
+  },
+  {
+   "row_index": 3,
+   "sheet_name": "staged_new_hitters_13270.csv",
+   "source_row": 4,
+   "row_kind": "batter_game",
+   "mykbo_game_id": 13270,
+   "raw_row": {
+    "payload_kind": "batter_game_row",
+    "source_file": "staged_new_hitters_13270.csv",
+    "source_row": 4,
+    "mykbo_game_id": 13270,
+    "cells": {
+     "mykbo_game_id": "13270",
+     "game_date": "2026-04-02",
+     "date_serial_if_appended": "46114",
+     "player": "Yang Eui-ji",
+     "team": "DOO",
+     "opponent": "SAM",
+     "opposing_starter": "Lee Seung-hyun",
+     "AB": "3",
+     "PA": "4",
+     "H": "0",
+     "Singles": "0",
+     "Doubles": "0",
+     "Triples": "0",
+     "HR": "0",
+     "TotalBases": "0",
+     "R": "1",
+     "RBI": "0",
+     "BB": "0",
+     "HBP": "1",
+     "SO": "0",
+     "SB": "0",
+     "HitsRunsRBIs": "1",
+     "FantasyVerified": "",
+     "FantasyCalculated": "",
+     "Season": "2026",
+     "TeamCode": "DOO",
+     "OpponentCode": "SAM",
+     "HomeAway": "Away",
+     "Position": "C",
+     "BattingOrder": "4",
+     "SourceURL": "https://mykbostats.com/games/13270",
+     "Status": "PROPOSED_NOT_APPLIED",
+     "Notes": ""
+    }
+   },
+   "row_hash_sha256": "3b0f731edeeebea9e583ce5bcc1fe80aee8f92776583c392c22b903e90bdebce"
+  },
+  {
+   "row_index": 4,
+   "sheet_name": "staged_new_hitters_13270.csv",
+   "source_row": 5,
+   "row_kind": "batter_game",
+   "mykbo_game_id": 13270,
+   "raw_row": {
+    "payload_kind": "batter_game_row",
+    "source_file": "staged_new_hitters_13270.csv",
+    "source_row": 5,
+    "mykbo_game_id": 13270,
+    "cells": {
+     "mykbo_game_id": "13270",
+     "game_date": "2026-04-02",
+     "date_serial_if_appended": "46114",
+     "player": "Daz Cameron",
+     "team": "DOO",
+     "opponent": "SAM",
+     "opposing_starter": "Lee Seung-hyun",
+     "AB": "4",
+     "PA": "4",
+     "H": "2",
+     "Singles": "1",
+     "Doubles": "1",
+     "Triples": "0",
+     "HR": "0",
+     "TotalBases": "3",
+     "R": "0",
+     "RBI": "0",
+     "BB": "0",
+     "HBP": "0",
+     "SO": "1",
+     "SB": "0",
+     "HitsRunsRBIs": "2",
+     "FantasyVerified": "",
+     "FantasyCalculated": "",
+     "Season": "2026",
+     "TeamCode": "DOO",
+     "OpponentCode": "SAM",
+     "HomeAway": "Away",
+     "Position": "DH",
+     "BattingOrder": "5",
+     "SourceURL": "https://mykbostats.com/games/13270",
+     "Status": "PROPOSED_NOT_APPLIED",
+     "Notes": ""
+    }
+   },
+   "row_hash_sha256": "ff66577a6480e2c07c7a94e9acf63a071c778f5c8cc76284749af2fd1f9977ce"
+  },
+  {
+   "row_index": 5,
+   "sheet_name": "staged_new_hitters_13270.csv",
+   "source_row": 6,
+   "row_kind": "batter_game",
+   "mykbo_game_id": 13270,
+   "raw_row": {
+    "payload_kind": "batter_game_row",
+    "source_file": "staged_new_hitters_13270.csv",
+    "source_row": 6,
+    "mykbo_game_id": 13270,
+    "cells": {
+     "mykbo_game_id": "13270",
+     "game_date": "2026-04-02",
+     "date_serial_if_appended": "46114",
+     "player": "An Jae-seok",
+     "team": "DOO",
+     "opponent": "SAM",
+     "opposing_starter": "Lee Seung-hyun",
+     "AB": "3",
+     "PA": "4",
+     "H": "1",
+     "Singles": "0",
+     "Doubles": "0",
+     "Triples": "0",
+     "HR": "1",
+     "TotalBases": "4",
+     "R": "1",
+     "RBI": "1",
+     "BB": "1",
+     "HBP": "0",
+     "SO": "1",
+     "SB": "0",
+     "HitsRunsRBIs": "3",
+     "FantasyVerified": "",
+     "FantasyCalculated": "",
+     "Season": "2026",
+     "TeamCode": "DOO",
+     "OpponentCode": "SAM",
+     "HomeAway": "Away",
+     "Position": "3B",
+     "BattingOrder": "6",
+     "SourceURL": "https://mykbostats.com/games/13270",
+     "Status": "PROPOSED_NOT_APPLIED",
+     "Notes": ""
+    }
+   },
+   "row_hash_sha256": "45e3118fce65972f3c784916a9e3983725d94f2d3ac6b3d80ffdf25b95ddd16a"
+  },
+  {
+   "row_index": 6,
+   "sheet_name": "staged_new_hitters_13270.csv",
+   "source_row": 7,
+   "row_kind": "batter_game",
+   "mykbo_game_id": 13270,
+   "raw_row": {
+    "payload_kind": "batter_game_row",
+    "source_file": "staged_new_hitters_13270.csv",
+    "source_row": 7,
+    "mykbo_game_id": 13270,
+    "cells": {
+     "mykbo_game_id": "13270",
+     "game_date": "2026-04-02",
+     "date_serial_if_appended": "46114",
+     "player": "Kang Seung-ho",
+     "team": "DOO",
+     "opponent": "SAM",
+     "opposing_starter": "Lee Seung-hyun",
+     "AB": "3",
+     "PA": "3",
+     "H": "0",
+     "Singles": "0",
+     "Doubles": "0",
+     "Triples": "0",
+     "HR": "0",
+     "TotalBases": "0",
+     "R": "0",
+     "RBI": "0",
+     "BB": "0",
+     "HBP": "0",
+     "SO": "2",
+     "SB": "0",
+     "HitsRunsRBIs": "0",
+     "FantasyVerified": "",
+     "FantasyCalculated": "",
+     "Season": "2026",
+     "TeamCode": "DOO",
+     "OpponentCode": "SAM",
+     "HomeAway": "Away",
+     "Position": "2B",
+     "BattingOrder": "7",
+     "SourceURL": "https://mykbostats.com/games/13270",
+     "Status": "PROPOSED_NOT_APPLIED",
+     "Notes": ""
+    }
+   },
+   "row_hash_sha256": "04cf1e638b3dbe8dc6c28f89ec1571f947048c41b550f389e6e92e9b1b7c9a42"
+  },
+  {
+   "row_index": 7,
+   "sheet_name": "staged_new_hitters_13270.csv",
+   "source_row": 8,
+   "row_kind": "batter_game",
+   "mykbo_game_id": 13270,
+   "raw_row": {
+    "payload_kind": "batter_game_row",
+    "source_file": "staged_new_hitters_13270.csv",
+    "source_row": 8,
+    "mykbo_game_id": 13270,
+    "cells": {
+     "mykbo_game_id": "13270",
+     "game_date": "2026-04-02",
+     "date_serial_if_appended": "46114",
+     "player": "Oh Myeong-jin",
+     "team": "DOO",
+     "opponent": "SAM",
+     "opposing_starter": "Lee Seung-hyun",
+     "AB": "1",
+     "PA": "1",
+     "H": "0",
+     "Singles": "0",
+     "Doubles": "0",
+     "Triples": "0",
+     "HR": "0",
+     "TotalBases": "0",
+     "R": "0",
+     "RBI": "0",
+     "BB": "0",
+     "HBP": "0",
+     "SO": "1",
+     "SB": "0",
+     "HitsRunsRBIs": "0",
+     "FantasyVerified": "",
+     "FantasyCalculated": "",
+     "Season": "2026",
+     "TeamCode": "DOO",
+     "OpponentCode": "SAM",
+     "HomeAway": "Away",
+     "Position": "PH",
+     "BattingOrder": "7",
+     "SourceURL": "https://mykbostats.com/games/13270",
+     "Status": "PROPOSED_NOT_APPLIED",
+     "Notes": ""
+    }
+   },
+   "row_hash_sha256": "a6d95aa485b2dbb493fa9f967461dae8f5f7d15fcf533b495cce05f556857b44"
+  },
+  {
+   "row_index": 8,
+   "sheet_name": "staged_new_hitters_13270.csv",
+   "source_row": 9,
+   "row_kind": "batter_game",
+   "mykbo_game_id": 13270,
+   "raw_row": {
+    "payload_kind": "batter_game_row",
+    "source_file": "staged_new_hitters_13270.csv",
+    "source_row": 9,
+    "mykbo_game_id": 13270,
+    "cells": {
+     "mykbo_game_id": "13270",
+     "game_date": "2026-04-02",
+     "date_serial_if_appended": "46114",
+     "player": "Lee Yu-chan",
+     "team": "DOO",
+     "opponent": "SAM",
+     "opposing_starter": "Lee Seung-hyun",
+     "AB": "2",
+     "PA": "3",
+     "H": "0",
+     "Singles": "0",
+     "Doubles": "0",
+     "Triples": "0",
+     "HR": "0",
+     "TotalBases": "0",
+     "R": "0",
+     "RBI": "1",
+     "BB": "1",
+     "HBP": "0",
+     "SO": "1",
+     "SB": "0",
+     "HitsRunsRBIs": "1",
+     "FantasyVerified": "",
+     "FantasyCalculated": "",
+     "Season": "2026",
+     "TeamCode": "DOO",
+     "OpponentCode": "SAM",
+     "HomeAway": "Away",
+     "Position": "LF",
+     "BattingOrder": "8",
+     "SourceURL": "https://mykbostats.com/games/13270",
+     "Status": "PROPOSED_NOT_APPLIED",
+     "Notes": ""
+    }
+   },
+   "row_hash_sha256": "9889007fb48f2a011588f3281129a276f6069a024a2a69f35f5424a2515f2e6f"
+  },
+  {
+   "row_index": 9,
+   "sheet_name": "staged_new_hitters_13270.csv",
+   "source_row": 10,
+   "row_kind": "batter_game",
+   "mykbo_game_id": 13270,
+   "raw_row": {
+    "payload_kind": "batter_game_row",
+    "source_file": "staged_new_hitters_13270.csv",
+    "source_row": 10,
+    "mykbo_game_id": 13270,
+    "cells": {
+     "mykbo_game_id": "13270",
+     "game_date": "2026-04-02",
+     "date_serial_if_appended": "46114",
+     "player": "Park Ji-hoon",
+     "team": "DOO",
+     "opponent": "SAM",
+     "opposing_starter": "Lee Seung-hyun",
+     "AB": "2",
+     "PA": "2",
+     "H": "0",
+     "Singles": "0",
+     "Doubles": "0",
+     "Triples": "0",
+     "HR": "0",
+     "TotalBases": "0",
+     "R": "0",
+     "RBI": "0",
+     "BB": "0",
+     "HBP": "0",
+     "SO": "0",
+     "SB": "0",
+     "HitsRunsRBIs": "0",
+     "FantasyVerified": "",
+     "FantasyCalculated": "",
+     "Season": "2026",
+     "TeamCode": "DOO",
+     "OpponentCode": "SAM",
+     "HomeAway": "Away",
+     "Position": "RF",
+     "BattingOrder": "9",
+     "SourceURL": "https://mykbostats.com/games/13270",
+     "Status": "PROPOSED_NOT_APPLIED",
+     "Notes": ""
+    }
+   },
+   "row_hash_sha256": "ca61eb57e36fb2968cba2e15bc0fc22bc1d9d2b402bd6e45c8454b20c408cd54"
+  },
+  {
+   "row_index": 10,
+   "sheet_name": "staged_new_hitters_13270.csv",
+   "source_row": 11,
+   "row_kind": "batter_game",
+   "mykbo_game_id": 13270,
+   "raw_row": {
+    "payload_kind": "batter_game_row",
+    "source_file": "staged_new_hitters_13270.csv",
+    "source_row": 11,
+    "mykbo_game_id": 13270,
+    "cells": {
+     "mykbo_game_id": "13270",
+     "game_date": "2026-04-02",
+     "date_serial_if_appended": "46114",
+     "player": "Kim In-tae",
+     "team": "DOO",
+     "opponent": "SAM",
+     "opposing_starter": "Lee Seung-hyun",
+     "AB": "1",
+     "PA": "1",
+     "H": "0",
+     "Singles": "0",
+     "Doubles": "0",
+     "Triples": "0",
+     "HR": "0",
+     "TotalBases": "0",
+     "R": "0",
+     "RBI": "0",
+     "BB": "0",
+     "HBP": "0",
+     "SO": "0",
+     "SB": "0",
+     "HitsRunsRBIs": "0",
+     "FantasyVerified": "",
+     "FantasyCalculated": "",
+     "Season": "2026",
+     "TeamCode": "DOO",
+     "OpponentCode": "SAM",
+     "HomeAway": "Away",
+     "Position": "PH",
+     "BattingOrder": "9",
+     "SourceURL": "https://mykbostats.com/games/13270",
+     "Status": "PROPOSED_NOT_APPLIED",
+     "Notes": ""
+    }
+   },
+   "row_hash_sha256": "c792208b9171020858151573ea9908660c1a84c0a2ee36a54608f536ef405f73"
+  },
+  {
+   "row_index": 11,
+   "sheet_name": "staged_new_hitters_13270.csv",
+   "source_row": 12,
+   "row_kind": "batter_game",
+   "mykbo_game_id": 13270,
+   "raw_row": {
+    "payload_kind": "batter_game_row",
+    "source_file": "staged_new_hitters_13270.csv",
+    "source_row": 12,
+    "mykbo_game_id": 13270,
+    "cells": {
+     "mykbo_game_id": "13270",
+     "game_date": "2026-04-02",
+     "date_serial_if_appended": "46114",
+     "player": "Jo Soo-haeng",
+     "team": "DOO",
+     "opponent": "SAM",
+     "opposing_starter": "Lee Seung-hyun",
+     "AB": "0",
+     "PA": "0",
+     "H": "0",
+     "Singles": "0",
+     "Doubles": "0",
+     "Triples": "0",
+     "HR": "0",
+     "TotalBases": "0",
+     "R": "0",
+     "RBI": "0",
+     "BB": "0",
+     "HBP": "0",
+     "SO": "0",
+     "SB": "0",
+     "HitsRunsRBIs": "0",
+     "FantasyVerified": "",
+     "FantasyCalculated": "",
+     "Season": "2026",
+     "TeamCode": "DOO",
+     "OpponentCode": "SAM",
+     "HomeAway": "Away",
+     "Position": "RF",
+     "BattingOrder": "9",
+     "SourceURL": "https://mykbostats.com/games/13270",
+     "Status": "PROPOSED_NOT_APPLIED",
+     "Notes": ""
+    }
+   },
+   "row_hash_sha256": "3c79cd715d78fce5c1aeffd02da4fbe4f47f7c8af12b6b6b22117f83e036c6f5"
+  },
+  {
+   "row_index": 12,
+   "sheet_name": "staged_new_hitters_13270.csv",
+   "source_row": 13,
+   "row_kind": "batter_game",
+   "mykbo_game_id": 13270,
+   "raw_row": {
+    "payload_kind": "batter_game_row",
+    "source_file": "staged_new_hitters_13270.csv",
+    "source_row": 13,
+    "mykbo_game_id": 13270,
+    "cells": {
+     "mykbo_game_id": "13270",
+     "game_date": "2026-04-02",
+     "date_serial_if_appended": "46114",
+     "player": "Kim Ji-chan",
+     "team": "SAM",
+     "opponent": "DOO",
+     "opposing_starter": "Choi Min-seok",
+     "AB": "2",
+     "PA": "4",
+     "H": "0",
+     "Singles": "0",
+     "Doubles": "0",
+     "Triples": "0",
+     "HR": "0",
+     "TotalBases": "0",
+     "R": "1",
+     "RBI": "0",
+     "BB": "2",
+     "HBP": "0",
+     "SO": "2",
+     "SB": "0",
+     "HitsRunsRBIs": "1",
+     "FantasyVerified": "",
+     "FantasyCalculated": "",
+     "Season": "2026",
+     "TeamCode": "SAM",
+     "OpponentCode": "DOO",
+     "HomeAway": "Home",
+     "Position": "CF",
+     "BattingOrder": "1",
+     "SourceURL": "https://mykbostats.com/games/13270",
+     "Status": "PROPOSED_NOT_APPLIED",
+     "Notes": ""
+    }
+   },
+   "row_hash_sha256": "689d4e6b2587cc6683241dae70830a44bd8d8a92efa3e795ffbf426bc81f7aab"
+  },
+  {
+   "row_index": 13,
+   "sheet_name": "staged_new_hitters_13270.csv",
+   "source_row": 14,
+   "row_kind": "batter_game",
+   "mykbo_game_id": 13270,
+   "raw_row": {
+    "payload_kind": "batter_game_row",
+    "source_file": "staged_new_hitters_13270.csv",
+    "source_row": 14,
+    "mykbo_game_id": 13270,
+    "cells": {
+     "mykbo_game_id": "13270",
+     "game_date": "2026-04-02",
+     "date_serial_if_appended": "46114",
+     "player": "Kim Seong-yoon",
+     "team": "SAM",
+     "opponent": "DOO",
+     "opposing_starter": "Choi Min-seok",
+     "AB": "4",
+     "PA": "4",
+     "H": "2",
+     "Singles": "2",
+     "Doubles": "0",
+     "Triples": "0",
+     "HR": "0",
+     "TotalBases": "2",
+     "R": "1",
+     "RBI": "0",
+     "BB": "0",
+     "HBP": "0",
+     "SO": "0",
+     "SB": "0",
+     "HitsRunsRBIs": "3",
+     "FantasyVerified": "",
+     "FantasyCalculated": "",
+     "Season": "2026",
+     "TeamCode": "SAM",
+     "OpponentCode": "DOO",
+     "HomeAway": "Home",
+     "Position": "RF",
+     "BattingOrder": "2",
+     "SourceURL": "https://mykbostats.com/games/13270",
+     "Status": "PROPOSED_NOT_APPLIED",
+     "Notes": ""
+    }
+   },
+   "row_hash_sha256": "1ef6be73785d87568ce99bf6e91e6925419eb400cc6dda9c16e2b5864246a599"
+  },
+  {
+   "row_index": 14,
+   "sheet_name": "staged_new_hitters_13270.csv",
+   "source_row": 15,
+   "row_kind": "batter_game",
+   "mykbo_game_id": 13270,
+   "raw_row": {
+    "payload_kind": "batter_game_row",
+    "source_file": "staged_new_hitters_13270.csv",
+    "source_row": 15,
+    "mykbo_game_id": 13270,
+    "cells": {
+     "mykbo_game_id": "13270",
+     "game_date": "2026-04-02",
+     "date_serial_if_appended": "46114",
+     "player": "Lewin Díaz",
+     "team": "SAM",
+     "opponent": "DOO",
+     "opposing_starter": "Choi Min-seok",
+     "AB": "3",
+     "PA": "4",
+     "H": "1",
+     "Singles": "1",
+     "Doubles": "0",
+     "Triples": "0",
+     "HR": "0",
+     "TotalBases": "1",
+     "R": "1",
+     "RBI": "0",
+     "BB": "1",
+     "HBP": "0",
+     "SO": "0",
+     "SB": "0",
+     "HitsRunsRBIs": "2",
+     "FantasyVerified": "",
+     "FantasyCalculated": "",
+     "Season": "2026",
+     "TeamCode": "SAM",
+     "OpponentCode": "DOO",
+     "HomeAway": "Home",
+     "Position": "1B",
+     "BattingOrder": "4",
+     "SourceURL": "https://mykbostats.com/games/13270",
+     "Status": "PROPOSED_NOT_APPLIED",
+     "Notes": ""
+    }
+   },
+   "row_hash_sha256": "34d4b6957348941f5327fa695364028eaea20180cb8448642dbf3fb81894361c"
+  },
+  {
+   "row_index": 15,
+   "sheet_name": "staged_new_hitters_13270.csv",
+   "source_row": 16,
+   "row_kind": "batter_game",
+   "mykbo_game_id": 13270,
+   "raw_row": {
+    "payload_kind": "batter_game_row",
+    "source_file": "staged_new_hitters_13270.csv",
+    "source_row": 16,
+    "mykbo_game_id": 13270,
+    "cells": {
+     "mykbo_game_id": "13270",
+     "game_date": "2026-04-02",
+     "date_serial_if_appended": "46114",
+     "player": "Kim Hun-gon",
+     "team": "SAM",
+     "opponent": "DOO",
+     "opposing_starter": "Choi Min-seok",
+     "AB": "0",
+     "PA": "0",
+     "H": "0",
+     "Singles": "0",
+     "Doubles": "0",
+     "Triples": "0",
+     "HR": "0",
+     "TotalBases": "0",
+     "R": "0",
+     "RBI": "0",
+     "BB": "0",
+     "HBP": "0",
+     "SO": "0",
+     "SB": "0",
+     "HitsRunsRBIs": "0",
+     "FantasyVerified": "",
+     "FantasyCalculated": "",
+     "Season": "2026",
+     "TeamCode": "SAM",
+     "OpponentCode": "DOO",
+     "HomeAway": "Home",
+     "Position": "LF",
+     "BattingOrder": "5",
+     "SourceURL": "https://mykbostats.com/games/13270",
+     "Status": "PROPOSED_NOT_APPLIED",
+     "Notes": ""
+    }
+   },
+   "row_hash_sha256": "8f22830a8714e3c6aab90c0285b47b0ac31ca97be2fe08540aebfab3a9f97455"
+  },
+  {
+   "row_index": 16,
+   "sheet_name": "staged_new_hitters_13270.csv",
+   "source_row": 17,
+   "row_kind": "batter_game",
+   "mykbo_game_id": 13270,
+   "raw_row": {
+    "payload_kind": "batter_game_row",
+    "source_file": "staged_new_hitters_13270.csv",
+    "source_row": 17,
+    "mykbo_game_id": 13270,
+    "cells": {
+     "mykbo_game_id": "13270",
+     "game_date": "2026-04-02",
+     "date_serial_if_appended": "46114",
+     "player": "Ryu Ji-hyuk",
+     "team": "SAM",
+     "opponent": "DOO",
+     "opposing_starter": "Choi Min-seok",
+     "AB": "3",
+     "PA": "4",
+     "H": "1",
+     "Singles": "0",
+     "Doubles": "0",
+     "Triples": "0",
+     "HR": "1",
+     "TotalBases": "4",
+     "R": "1",
+     "RBI": "2",
+     "BB": "1",
+     "HBP": "0",
+     "SO": "1",
+     "SB": "0",
+     "HitsRunsRBIs": "4",
+     "FantasyVerified": "",
+     "FantasyCalculated": "",
+     "Season": "2026",
+     "TeamCode": "SAM",
+     "OpponentCode": "DOO",
+     "HomeAway": "Home",
+     "Position": "2B",
+     "BattingOrder": "6",
+     "SourceURL": "https://mykbostats.com/games/13270",
+     "Status": "PROPOSED_NOT_APPLIED",
+     "Notes": ""
+    }
+   },
+   "row_hash_sha256": "b8b9c6a860f063c6b8bc38dd618d2352c9d3189434bc84105082cf371f24ed3d"
+  },
+  {
+   "row_index": 17,
+   "sheet_name": "staged_new_hitters_13270.csv",
+   "source_row": 18,
+   "row_kind": "batter_game",
+   "mykbo_game_id": 13270,
+   "raw_row": {
+    "payload_kind": "batter_game_row",
+    "source_file": "staged_new_hitters_13270.csv",
+    "source_row": 18,
+    "mykbo_game_id": 13270,
+    "cells": {
+     "mykbo_game_id": "13270",
+     "game_date": "2026-04-02",
+     "date_serial_if_appended": "46114",
+     "player": "Kim Young-woong",
+     "team": "SAM",
+     "opponent": "DOO",
+     "opposing_starter": "Choi Min-seok",
+     "AB": "4",
+     "PA": "4",
+     "H": "0",
+     "Singles": "0",
+     "Doubles": "0",
+     "Triples": "0",
+     "HR": "0",
+     "TotalBases": "0",
+     "R": "0",
+     "RBI": "0",
+     "BB": "0",
+     "HBP": "0",
+     "SO": "1",
+     "SB": "0",
+     "HitsRunsRBIs": "0",
+     "FantasyVerified": "",
+     "FantasyCalculated": "",
+     "Season": "2026",
+     "TeamCode": "SAM",
+     "OpponentCode": "DOO",
+     "HomeAway": "Home",
+     "Position": "3B",
+     "BattingOrder": "7",
+     "SourceURL": "https://mykbostats.com/games/13270",
+     "Status": "PROPOSED_NOT_APPLIED",
+     "Notes": ""
+    }
+   },
+   "row_hash_sha256": "0ccb543882c0508be75ff588581c2cfc818dcbfd12d642c1665c0f2d53cc5af2"
+  },
+  {
+   "row_index": 18,
+   "sheet_name": "staged_new_hitters_13270.csv",
+   "source_row": 19,
+   "row_kind": "batter_game",
+   "mykbo_game_id": 13270,
+   "raw_row": {
+    "payload_kind": "batter_game_row",
+    "source_file": "staged_new_hitters_13270.csv",
+    "source_row": 19,
+    "mykbo_game_id": 13270,
+    "cells": {
+     "mykbo_game_id": "13270",
+     "game_date": "2026-04-02",
+     "date_serial_if_appended": "46114",
+     "player": "Lee Jae-hyeon",
+     "team": "SAM",
+     "opponent": "DOO",
+     "opposing_starter": "Choi Min-seok",
+     "AB": "4",
+     "PA": "4",
+     "H": "0",
+     "Singles": "0",
+     "Doubles": "0",
+     "Triples": "0",
+     "HR": "0",
+     "TotalBases": "0",
+     "R": "0",
+     "RBI": "0",
+     "BB": "0",
+     "HBP": "0",
+     "SO": "0",
+     "SB": "0",
+     "HitsRunsRBIs": "0",
+     "FantasyVerified": "",
+     "FantasyCalculated": "",
+     "Season": "2026",
+     "TeamCode": "SAM",
+     "OpponentCode": "DOO",
+     "HomeAway": "Home",
+     "Position": "SS",
+     "BattingOrder": "8",
+     "SourceURL": "https://mykbostats.com/games/13270",
+     "Status": "PROPOSED_NOT_APPLIED",
+     "Notes": ""
+    }
+   },
+   "row_hash_sha256": "b51ff48ae659132314675344b0f3e457622a7ebe1dbb8667bd6e4bb76514cfdb"
+  },
+  {
+   "row_index": 19,
+   "sheet_name": "staged_new_hitters_13270.csv",
+   "source_row": 20,
+   "row_kind": "batter_game",
+   "mykbo_game_id": 13270,
+   "raw_row": {
+    "payload_kind": "batter_game_row",
+    "source_file": "staged_new_hitters_13270.csv",
+    "source_row": 20,
+    "mykbo_game_id": 13270,
+    "cells": {
+     "mykbo_game_id": "13270",
+     "game_date": "2026-04-02",
+     "date_serial_if_appended": "46114",
+     "player": "Park Sei-hyok",
+     "team": "SAM",
+     "opponent": "DOO",
+     "opposing_starter": "Choi Min-seok",
+     "AB": "3",
+     "PA": "3",
+     "H": "0",
+     "Singles": "0",
+     "Doubles": "0",
+     "Triples": "0",
+     "HR": "0",
+     "TotalBases": "0",
+     "R": "0",
+     "RBI": "0",
+     "BB": "0",
+     "HBP": "0",
+     "SO": "1",
+     "SB": "0",
+     "HitsRunsRBIs": "0",
+     "FantasyVerified": "",
+     "FantasyCalculated": "",
+     "Season": "2026",
+     "TeamCode": "SAM",
+     "OpponentCode": "DOO",
+     "HomeAway": "Home",
+     "Position": "C",
+     "BattingOrder": "9",
+     "SourceURL": "https://mykbostats.com/games/13270",
+     "Status": "PROPOSED_NOT_APPLIED",
+     "Notes": ""
+    }
+   },
+   "row_hash_sha256": "fcde76e9d4d2045d27a715e91f79ab1e0adbc5b4087d584b63061745a3bb3c6b"
+  },
+  {
+   "row_index": 20,
+   "sheet_name": "staged_new_pitchers_13270.csv",
+   "source_row": 1,
+   "row_kind": "pitcher_game",
+   "mykbo_game_id": 13270,
+   "raw_row": {
+    "payload_kind": "pitcher_game_row",
+    "source_file": "staged_new_pitchers_13270.csv",
+    "source_row": 1,
+    "mykbo_game_id": 13270,
+    "cells": {
+     "mykbo_game_id": "13270",
+     "game_date": "2026-04-02",
+     "date_serial_if_appended": "46114",
+     "pitcher": "Choi Min-seok",
+     "team": "DOO",
+     "opponent": "SAM",
+     "Starter": "Yes",
+     "Throws": "",
+     "IP": "6",
+     "PitchingOuts": "18",
+     "Strikeouts": "4",
+     "HitsAllowed": "2",
+     "WalksAllowed": "5",
+     "EarnedRuns": "0",
+     "Pitches": "88",
+     "FirstInningHits": "0",
+     "FirstInningRuns": "1",
+     "FirstInningClassification": "VERIFIED_FROM_PBP",
+     "Decision": "ND",
+     "WinFlagText": "No",
+     "QualityStart": "Yes",
+     "FantasyVerified": "",
+     "FantasyCalculated": "",
+     "Season": "2026",
+     "TeamCode": "DOO",
+     "OpponentCode": "SAM",
+     "HomeAway": "Away",
+     "SourceURL": "https://mykbostats.com/games/13270",
+     "Status": "PROPOSED_NOT_APPLIED",
+     "Notes": "Starter."
+    }
+   },
+   "row_hash_sha256": "8b491d48681544e13d8662e912728e8f96c79e8371f87a85e444c3f7f77fe8ff"
+  },
+  {
+   "row_index": 21,
+   "sheet_name": "staged_new_pitchers_13270.csv",
+   "source_row": 2,
+   "row_kind": "pitcher_game",
+   "mykbo_game_id": 13270,
+   "raw_row": {
+    "payload_kind": "pitcher_game_row",
+    "source_file": "staged_new_pitchers_13270.csv",
+    "source_row": 2,
+    "mykbo_game_id": 13270,
+    "cells": {
+     "mykbo_game_id": "13270",
+     "game_date": "2026-04-02",
+     "date_serial_if_appended": "46114",
+     "pitcher": "Lee Byeong-heon",
+     "team": "DOO",
+     "opponent": "SAM",
+     "Starter": "No",
+     "Throws": "",
+     "IP": "1",
+     "PitchingOuts": "3",
+     "Strikeouts": "1",
+     "HitsAllowed": "0",
+     "WalksAllowed": "0",
+     "EarnedRuns": "0",
+     "Pitches": "14",
+     "FirstInningHits": "",
+     "FirstInningRuns": "",
+     "FirstInningClassification": "NOT_APPLICABLE",
+     "Decision": "ND",
+     "WinFlagText": "No",
+     "QualityStart": "No",
+     "FantasyVerified": "",
+     "FantasyCalculated": "",
+     "Season": "2026",
+     "TeamCode": "DOO",
+     "OpponentCode": "SAM",
+     "HomeAway": "Away",
+     "SourceURL": "https://mykbostats.com/games/13270",
+     "Status": "PROPOSED_NOT_APPLIED",
+     "Notes": ""
+    }
+   },
+   "row_hash_sha256": "096c466a4c10eef8167154f5f32fab07a6a330ff5e01fcbaf08e4b7ba8de6d81"
+  },
+  {
+   "row_index": 22,
+   "sheet_name": "staged_new_pitchers_13270.csv",
+   "source_row": 3,
+   "row_kind": "pitcher_game",
+   "mykbo_game_id": 13270,
+   "raw_row": {
+    "payload_kind": "pitcher_game_row",
+    "source_file": "staged_new_pitchers_13270.csv",
+    "source_row": 3,
+    "mykbo_game_id": 13270,
+    "cells": {
+     "mykbo_game_id": "13270",
+     "game_date": "2026-04-02",
+     "date_serial_if_appended": "46114",
+     "pitcher": "Tamura Ichiro",
+     "team": "DOO",
+     "opponent": "SAM",
+     "Starter": "No",
+     "Throws": "",
+     "IP": "1",
+     "PitchingOuts": "3",
+     "Strikeouts": "1",
+     "HitsAllowed": "4",
+     "WalksAllowed": "0",
+     "EarnedRuns": "4",
+     "Pitches": "24",
+     "FirstInningHits": "",
+     "FirstInningRuns": "",
+     "FirstInningClassification": "NOT_APPLICABLE",
+     "Decision": "L",
+     "WinFlagText": "No",
+     "QualityStart": "No",
+     "FantasyVerified": "",
+     "FantasyCalculated": "",
+     "Season": "2026",
+     "TeamCode": "DOO",
+     "OpponentCode": "SAM",
+     "HomeAway": "Away",
+     "SourceURL": "https://mykbostats.com/games/13270",
+     "Status": "PROPOSED_NOT_APPLIED",
+     "Notes": ""
+    }
+   },
+   "row_hash_sha256": "a4853a8785b91da47c1e84835bcf5976c71200764f30b16a7f20926e02198f13"
+  },
+  {
+   "row_index": 23,
+   "sheet_name": "staged_new_pitchers_13270.csv",
+   "source_row": 4,
+   "row_kind": "pitcher_game",
+   "mykbo_game_id": 13270,
+   "raw_row": {
+    "payload_kind": "pitcher_game_row",
+    "source_file": "staged_new_pitchers_13270.csv",
+    "source_row": 4,
+    "mykbo_game_id": 13270,
+    "cells": {
+     "mykbo_game_id": "13270",
+     "game_date": "2026-04-02",
+     "date_serial_if_appended": "46114",
+     "pitcher": "Lee Seung-hyun",
+     "team": "SAM",
+     "opponent": "DOO",
+     "Starter": "Yes",
+     "Throws": "",
+     "IP": "5",
+     "PitchingOuts": "15",
+     "Strikeouts": "5",
+     "HitsAllowed": "2",
+     "WalksAllowed": "2",
+     "EarnedRuns": "1",
+     "Pitches": "79",
+     "FirstInningHits": "0",
+     "FirstInningRuns": "0",
+     "FirstInningClassification": "VERIFIED_FROM_PBP",
+     "Decision": "ND",
+     "WinFlagText": "No",
+     "QualityStart": "No",
+     "FantasyVerified": "",
+     "FantasyCalculated": "",
+     "Season": "2026",
+     "TeamCode": "SAM",
+     "OpponentCode": "DOO",
+     "HomeAway": "Home",
+     "SourceURL": "https://mykbostats.com/games/13270",
+     "Status": "PROPOSED_NOT_APPLIED",
+     "Notes": "Starter."
+    }
+   },
+   "row_hash_sha256": "5f973f4f8ac8c18b705b30861a0eeb6c5febb3f19c18154d3cc34cda7da03ea3"
+  },
+  {
+   "row_index": 24,
+   "sheet_name": "staged_new_pitchers_13270.csv",
+   "source_row": 5,
+   "row_kind": "pitcher_game",
+   "mykbo_game_id": 13270,
+   "raw_row": {
+    "payload_kind": "pitcher_game_row",
+    "source_file": "staged_new_pitchers_13270.csv",
+    "source_row": 5,
+    "mykbo_game_id": 13270,
+    "cells": {
+     "mykbo_game_id": "13270",
+     "game_date": "2026-04-02",
+     "date_serial_if_appended": "46114",
+     "pitcher": "Miyaji Yura",
+     "team": "SAM",
+     "opponent": "DOO",
+     "Starter": "No",
+     "Throws": "",
+     "IP": "1",
+     "PitchingOuts": "3",
+     "Strikeouts": "1",
+     "HitsAllowed": "0",
+     "WalksAllowed": "0",
+     "EarnedRuns": "0",
+     "Pitches": "12",
+     "FirstInningHits": "",
+     "FirstInningRuns": "",
+     "FirstInningClassification": "NOT_APPLICABLE",
+     "Decision": "ND",
+     "WinFlagText": "No",
+     "QualityStart": "No",
+     "FantasyVerified": "",
+     "FantasyCalculated": "",
+     "Season": "2026",
+     "TeamCode": "SAM",
+     "OpponentCode": "DOO",
+     "HomeAway": "Home",
+     "SourceURL": "https://mykbostats.com/games/13270",
+     "Status": "PROPOSED_NOT_APPLIED",
+     "Notes": ""
+    }
+   },
+   "row_hash_sha256": "c641eb083c84e1ae8c4539a288c0493ef037041488a0970443d97701c01743ad"
+  },
+  {
+   "row_index": 25,
+   "sheet_name": "staged_new_pitchers_13270.csv",
+   "source_row": 6,
+   "row_kind": "pitcher_game",
+   "mykbo_game_id": 13270,
+   "raw_row": {
+    "payload_kind": "pitcher_game_row",
+    "source_file": "staged_new_pitchers_13270.csv",
+    "source_row": 6,
+    "mykbo_game_id": 13270,
+    "cells": {
+     "mykbo_game_id": "13270",
+     "game_date": "2026-04-02",
+     "date_serial_if_appended": "46114",
+     "pitcher": "Lee Seung-min",
+     "team": "SAM",
+     "opponent": "DOO",
+     "Starter": "No",
+     "Throws": "",
+     "IP": "1",
+     "PitchingOuts": "3",
+     "Strikeouts": "1",
+     "HitsAllowed": "0",
+     "WalksAllowed": "0",
+     "EarnedRuns": "0",
+     "Pitches": "14",
+     "FirstInningHits": "",
+     "FirstInningRuns": "",
+     "FirstInningClassification": "NOT_APPLICABLE",
+     "Decision": "ND",
+     "WinFlagText": "No",
+     "QualityStart": "No",
+     "FantasyVerified": "",
+     "FantasyCalculated": "",
+     "Season": "2026",
+     "TeamCode": "SAM",
+     "OpponentCode": "DOO",
+     "HomeAway": "Home",
+     "SourceURL": "https://mykbostats.com/games/13270",
+     "Status": "PROPOSED_NOT_APPLIED",
+     "Notes": ""
+    }
+   },
+   "row_hash_sha256": "76a44856ddc3330b4054b348d354ddda28537b783f956c8f291bccbcf4cbde73"
+  },
+  {
+   "row_index": 26,
+   "sheet_name": "staged_new_pitchers_13270.csv",
+   "source_row": 7,
+   "row_kind": "pitcher_game",
+   "mykbo_game_id": 13270,
+   "raw_row": {
+    "payload_kind": "pitcher_game_row",
+    "source_file": "staged_new_pitchers_13270.csv",
+    "source_row": 7,
+    "mykbo_game_id": 13270,
+    "cells": {
+     "mykbo_game_id": "13270",
+     "game_date": "2026-04-02",
+     "date_serial_if_appended": "46114",
+     "pitcher": "Choi Ji-gwang",
+     "team": "SAM",
+     "opponent": "DOO",
+     "Starter": "No",
+     "Throws": "",
+     "IP": "1",
+     "PitchingOuts": "3",
+     "Strikeouts": "0",
+     "HitsAllowed": "1",
+     "WalksAllowed": "0",
+     "EarnedRuns": "0",
+     "Pitches": "8",
+     "FirstInningHits": "",
+     "FirstInningRuns": "",
+     "FirstInningClassification": "NOT_APPLICABLE",
+     "Decision": "W",
+     "WinFlagText": "Yes",
+     "QualityStart": "No",
+     "FantasyVerified": "",
+     "FantasyCalculated": "",
+     "Season": "2026",
+     "TeamCode": "SAM",
+     "OpponentCode": "DOO",
+     "HomeAway": "Home",
+     "SourceURL": "https://mykbostats.com/games/13270",
+     "Status": "PROPOSED_NOT_APPLIED",
+     "Notes": ""
+    }
+   },
+   "row_hash_sha256": "9f6809fb7ba0088787490c153890801ffda8195f489841ddcdb55b704341f969"
+  },
+  {
+   "row_index": 27,
+   "sheet_name": "staged_new_pitchers_13270.csv",
+   "source_row": 8,
+   "row_kind": "pitcher_game",
+   "mykbo_game_id": 13270,
+   "raw_row": {
+    "payload_kind": "pitcher_game_row",
+    "source_file": "staged_new_pitchers_13270.csv",
+    "source_row": 8,
+    "mykbo_game_id": 13270,
+    "cells": {
+     "mykbo_game_id": "13270",
+     "game_date": "2026-04-02",
+     "date_serial_if_appended": "46114",
+     "pitcher": "Kim Jae-yoon",
+     "team": "SAM",
+     "opponent": "DOO",
+     "Starter": "No",
+     "Throws": "",
+     "IP": "1",
+     "PitchingOuts": "3",
+     "Strikeouts": "1",
+     "HitsAllowed": "1",
+     "WalksAllowed": "0",
+     "EarnedRuns": "1",
+     "Pitches": "9",
+     "FirstInningHits": "",
+     "FirstInningRuns": "",
+     "FirstInningClassification": "NOT_APPLICABLE",
+     "Decision": "ND",
+     "WinFlagText": "No",
+     "QualityStart": "No",
+     "FantasyVerified": "",
+     "FantasyCalculated": "",
+     "Season": "2026",
+     "TeamCode": "SAM",
+     "OpponentCode": "DOO",
+     "HomeAway": "Home",
+     "SourceURL": "https://mykbostats.com/games/13270",
+     "Status": "PROPOSED_NOT_APPLIED",
+     "Notes": ""
+    }
+   },
+   "row_hash_sha256": "b099f415dccf3613a563551e480960590a6b51d4ca5cb8e70b25c3d9f04f00a1"
+  }
+ ],
+ "derived": {
+  "gates": {
+   "V4": "pass",
+   "V4_disjoint": "pass",
+   "V3": "pass",
+   "V5_rows": "pass",
+   "V7": "pass",
+   "V5_game_level": "pass"
+  },
+  "row_gates": {
+   "0": {
+    "V3": "pass",
+    "V4": "pass",
+    "V5": "pass",
+    "V7": "pass"
+   },
+   "1": {
+    "V3": "pass",
+    "V4": "pass",
+    "V5": "pass",
+    "V7": "pass"
+   },
+   "2": {
+    "V3": "pass",
+    "V4": "pass",
+    "V5": "pass",
+    "V7": "pass"
+   },
+   "3": {
+    "V3": "pass",
+    "V4": "pass",
+    "V5": "pass",
+    "V7": "pass"
+   },
+   "4": {
+    "V3": "pass",
+    "V4": "pass",
+    "V5": "pass",
+    "V7": "pass"
+   },
+   "5": {
+    "V3": "pass",
+    "V4": "pass",
+    "V5": "pass",
+    "V7": "pass"
+   },
+   "6": {
+    "V3": "pass",
+    "V4": "pass",
+    "V5": "pass",
+    "V7": "pass"
+   },
+   "7": {
+    "V3": "pass",
+    "V4": "pass",
+    "V5": "pass",
+    "V7": "pass"
+   },
+   "8": {
+    "V3": "pass",
+    "V4": "pass",
+    "V5": "pass",
+    "V7": "pass"
+   },
+   "9": {
+    "V3": "pass",
+    "V4": "pass",
+    "V5": "pass",
+    "V7": "pass"
+   },
+   "10": {
+    "V3": "pass",
+    "V4": "pass",
+    "V5": "pass",
+    "V7": "pass"
+   },
+   "11": {
+    "V3": "pass",
+    "V4": "pass",
+    "V5": "pass",
+    "V7": "pass"
+   },
+   "12": {
+    "V3": "pass",
+    "V4": "pass",
+    "V5": "pass",
+    "V7": "pass"
+   },
+   "13": {
+    "V3": "pass",
+    "V4": "pass",
+    "V5": "pass",
+    "V7": "pass"
+   },
+   "14": {
+    "V3": "pass",
+    "V4": "pass",
+    "V5": "pass",
+    "V7": "pass"
+   },
+   "15": {
+    "V3": "pass",
+    "V4": "pass",
+    "V5": "pass",
+    "V7": "pass"
+   },
+   "16": {
+    "V3": "pass",
+    "V4": "pass",
+    "V5": "pass",
+    "V7": "pass"
+   },
+   "17": {
+    "V3": "pass",
+    "V4": "pass",
+    "V5": "pass",
+    "V7": "pass"
+   },
+   "18": {
+    "V3": "pass",
+    "V4": "pass",
+    "V5": "pass",
+    "V7": "pass"
+   },
+   "19": {
+    "V3": "pass",
+    "V4": "pass",
+    "V5": "pass",
+    "V7": "pass"
+   },
+   "20": {
+    "V3": "pass",
+    "V4": "pass",
+    "V5": "pass",
+    "V7": "pass"
+   },
+   "21": {
+    "V3": "pass",
+    "V4": "pass",
+    "V5": "pass",
+    "V7": "pass"
+   },
+   "22": {
+    "V3": "pass",
+    "V4": "pass",
+    "V5": "pass",
+    "V7": "pass"
+   },
+   "23": {
+    "V3": "pass",
+    "V4": "pass",
+    "V5": "pass",
+    "V7": "pass"
+   },
+   "24": {
+    "V3": "pass",
+    "V4": "pass",
+    "V5": "pass",
+    "V7": "pass"
+   },
+   "25": {
+    "V3": "pass",
+    "V4": "pass",
+    "V5": "pass",
+    "V7": "pass"
+   },
+   "26": {
+    "V3": "pass",
+    "V4": "pass",
+    "V5": "pass",
+    "V7": "pass"
+   },
+   "27": {
+    "V3": "pass",
+    "V4": "pass",
+    "V5": "pass",
+    "V7": "pass"
+   }
+  },
+  "identities": {
+   "An Jae-seok|DOO": {
+    "rows": [
+     5
+    ],
+    "plausible_players": 1,
+    "outcome": "matched",
+    "method": "name_team",
+    "evidence": {
+     "name": "An Jae-seok",
+     "team": "DOO"
+    }
+   },
+   "Choi Ji-gwang|SAM": {
+    "rows": [
+     26
+    ],
+    "plausible_players": 0,
+    "outcome": "proposed_new",
+    "method": "proposed_new",
+    "evidence": {
+     "name": "Choi Ji-gwang",
+     "team": "SAM"
+    }
+   },
+   "Choi Min-seok|DOO": {
+    "rows": [
+     20
+    ],
+    "plausible_players": 1,
+    "outcome": "matched",
+    "method": "name_team",
+    "evidence": {
+     "name": "Choi Min-seok",
+     "team": "DOO"
+    }
+   },
+   "Daz Cameron|DOO": {
+    "rows": [
+     4
+    ],
+    "plausible_players": 0,
+    "outcome": "proposed_new",
+    "method": "proposed_new",
+    "evidence": {
+     "name": "Daz Cameron",
+     "team": "DOO"
+    }
+   },
+   "Jo Soo-haeng|DOO": {
+    "rows": [
+     11
+    ],
+    "plausible_players": 1,
+    "outcome": "matched",
+    "method": "name_team",
+    "evidence": {
+     "name": "Jo Soo-haeng",
+     "team": "DOO"
+    }
+   },
+   "Jung Soo-bin|DOO": {
+    "rows": [
+     1
+    ],
+    "plausible_players": 1,
+    "outcome": "matched",
+    "method": "name_team",
+    "evidence": {
+     "name": "Jung Soo-bin",
+     "team": "DOO"
+    }
+   },
+   "Kang Seung-ho|DOO": {
+    "rows": [
+     6
+    ],
+    "plausible_players": 1,
+    "outcome": "matched",
+    "method": "name_team",
+    "evidence": {
+     "name": "Kang Seung-ho",
+     "team": "DOO"
+    }
+   },
+   "Kim Hun-gon|SAM": {
+    "rows": [
+     15
+    ],
+    "plausible_players": 1,
+    "outcome": "matched",
+    "method": "name_team",
+    "evidence": {
+     "name": "Kim Hun-gon",
+     "team": "SAM"
+    }
+   },
+   "Kim In-tae|DOO": {
+    "rows": [
+     10
+    ],
+    "plausible_players": 0,
+    "outcome": "proposed_new",
+    "method": "proposed_new",
+    "evidence": {
+     "name": "Kim In-tae",
+     "team": "DOO"
+    }
+   },
+   "Kim Jae-yoon|SAM": {
+    "rows": [
+     27
+    ],
+    "plausible_players": 0,
+    "outcome": "proposed_new",
+    "method": "proposed_new",
+    "evidence": {
+     "name": "Kim Jae-yoon",
+     "team": "SAM"
+    }
+   },
+   "Kim Ji-chan|SAM": {
+    "rows": [
+     12
+    ],
+    "plausible_players": 1,
+    "outcome": "matched",
+    "method": "name_team",
+    "evidence": {
+     "name": "Kim Ji-chan",
+     "team": "SAM"
+    }
+   },
+   "Kim Seong-yoon|SAM": {
+    "rows": [
+     13
+    ],
+    "plausible_players": 1,
+    "outcome": "matched",
+    "method": "name_team",
+    "evidence": {
+     "name": "Kim Seong-yoon",
+     "team": "SAM"
+    }
+   },
+   "Kim Young-woong|SAM": {
+    "rows": [
+     17
+    ],
+    "plausible_players": 1,
+    "outcome": "matched",
+    "method": "name_team",
+    "evidence": {
+     "name": "Kim Young-woong",
+     "team": "SAM"
+    }
+   },
+   "Lee Byeong-heon|DOO": {
+    "rows": [
+     21
+    ],
+    "plausible_players": 1,
+    "outcome": "matched",
+    "method": "name_team",
+    "evidence": {
+     "name": "Lee Byeong-heon",
+     "team": "DOO"
+    }
+   },
+   "Lee Jae-hyeon|SAM": {
+    "rows": [
+     18
+    ],
+    "plausible_players": 1,
+    "outcome": "matched",
+    "method": "name_team",
+    "evidence": {
+     "name": "Lee Jae-hyeon",
+     "team": "SAM"
+    }
+   },
+   "Lee Seung-hyun|SAM|pcode:51454": {
+    "rows": [
+     23
+    ],
+    "plausible_players": 1,
+    "outcome": "matched",
+    "method": "pcode_registry",
+    "evidence": {
+     "pcode": "51454",
+     "registry_player": [
+      "Lee Seung-hyun",
+      "SAM"
+     ]
+    }
+   },
+   "Lee Seung-min|SAM": {
+    "rows": [
+     25
+    ],
+    "plausible_players": 1,
+    "outcome": "matched",
+    "method": "name_team",
+    "evidence": {
+     "name": "Lee Seung-min",
+     "team": "SAM"
+    }
+   },
+   "Lee Yu-chan|DOO": {
+    "rows": [
+     8
+    ],
+    "plausible_players": 1,
+    "outcome": "matched",
+    "method": "name_team",
+    "evidence": {
+     "name": "Lee Yu-chan",
+     "team": "DOO"
+    }
+   },
+   "Lewin Díaz|SAM": {
+    "rows": [
+     14
+    ],
+    "plausible_players": 1,
+    "outcome": "matched",
+    "method": "name_team",
+    "evidence": {
+     "name": "Lewin Díaz",
+     "team": "SAM"
+    }
+   },
+   "Miyaji Yura|SAM": {
+    "rows": [
+     24
+    ],
+    "plausible_players": 0,
+    "outcome": "proposed_new",
+    "method": "proposed_new",
+    "evidence": {
+     "name": "Miyaji Yura",
+     "team": "SAM"
+    }
+   },
+   "Oh Myeong-jin|DOO": {
+    "rows": [
+     7
+    ],
+    "plausible_players": 1,
+    "outcome": "matched",
+    "method": "name_team",
+    "evidence": {
+     "name": "Oh Myeong-jin",
+     "team": "DOO"
+    }
+   },
+   "Park Chan-ho|DOO": {
+    "rows": [
+     0
+    ],
+    "plausible_players": 1,
+    "outcome": "matched",
+    "method": "name_team",
+    "evidence": {
+     "name": "Park Chan-ho",
+     "team": "DOO"
+    }
+   },
+   "Park Ji-hoon|DOO": {
+    "rows": [
+     9
+    ],
+    "plausible_players": 1,
+    "outcome": "matched",
+    "method": "name_team",
+    "evidence": {
+     "name": "Park Ji-hoon",
+     "team": "DOO"
+    }
+   },
+   "Park Sei-hyok|SAM": {
+    "rows": [
+     19
+    ],
+    "plausible_players": 0,
+    "outcome": "proposed_new",
+    "method": "proposed_new",
+    "evidence": {
+     "name": "Park Sei-hyok",
+     "team": "SAM"
+    }
+   },
+   "Ryu Ji-hyuk|SAM": {
+    "rows": [
+     16
+    ],
+    "plausible_players": 1,
+    "outcome": "matched",
+    "method": "name_team",
+    "evidence": {
+     "name": "Ryu Ji-hyuk",
+     "team": "SAM"
+    }
+   },
+   "Tamura Ichiro|DOO": {
+    "rows": [
+     22
+    ],
+    "plausible_players": 0,
+    "outcome": "proposed_new",
+    "method": "proposed_new",
+    "evidence": {
+     "name": "Tamura Ichiro",
+     "team": "DOO"
+    }
+   },
+   "Yang Eui-ji|DOO": {
+    "rows": [
+     3
+    ],
+    "plausible_players": 1,
+    "outcome": "matched",
+    "method": "name_team",
+    "evidence": {
+     "name": "Yang Eui-ji",
+     "team": "DOO"
+    }
+   },
+   "Yang Suk-hwan|DOO": {
+    "rows": [
+     2
+    ],
+    "plausible_players": 1,
+    "outcome": "matched",
+    "method": "name_team",
+    "evidence": {
+     "name": "Yang Suk-hwan",
+     "team": "DOO"
+    }
+   }
+  },
+  "counts": {
+   "per_game": {
+    "13270": [
+     20,
+     8
+    ]
+   },
+   "rows": 28,
+   "provenance": {
+    "clean": 0,
+    "partial_new": 28,
+    "verified_existing": 2,
+    "excluded_quarantined": 0
+   },
+   "identities": {
+    "distinct": 28,
+    "matched": 21,
+    "proposed_new": 7,
+    "ambiguous": 0
+   },
+   "rows_by_outcome": {
+    "matched": 21,
+    "proposed_new": 7
+   }
+  },
+  "v4_conflicts": [],
+  "promoted_overlap": {},
+  "partial_checks": {
+   "13270": {
+    "existing_key_collisions": [],
+    "staged_sums": {
+     "batting_R_by_team": {
+      "DOO": 2,
+      "SAM": 4
+     },
+     "batting_H_by_team": {
+      "DOO": 4,
+      "SAM": 4
+     },
+     "pitching_outs_by_team": {
+      "DOO": 24,
+      "SAM": 27
+     }
+    },
+    "combined_sums": {
+     "batting_R_by_team": {
+      "SAM": 5,
+      "DOO": 2
+     },
+     "batting_H_by_team": {
+      "SAM": 6,
+      "DOO": 4
+     },
+     "pitching_outs_by_team": {
+      "SAM": 27,
+      "DOO": 24
+     }
+    },
+    "v5_game_level": "pass",
+    "totals_mode": "declared"
+   }
+  }
+ }
+}
